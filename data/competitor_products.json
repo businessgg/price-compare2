@@ -37,7 +37,7 @@
   },
   {
     "name": "Midea dishwasher WQP12-W7633G",
-    "price": 139900.0,
+    "price": 145000.0,
     "url": "https://japanelectronics.com.pk/products/midea-dishwasher-wqp12-w7633g",
     "available": true
   },
@@ -117,7 +117,7 @@
     "name": "ANEX ESPRESSO COFFEE MAKER (AG-825)",
     "price": 26300.0,
     "url": "https://japanelectronics.com.pk/products/anex-espresso-coffee-maker-ag-825",
-    "available": false
+    "available": true
   },
   {
     "name": "ANEX HAND BLENDER (AG-144)",
@@ -621,7 +621,7 @@
     "name": "HAIER TAWM (HWM 150-B699S8)",
     "price": 105500.0,
     "url": "https://japanelectronics.com.pk/products/haier-tawm-hwm-150-b699s8-1",
-    "available": false
+    "available": true
   },
   {
     "name": "HAIER W.M (HWM-100-196E) TWIN TUB",
@@ -945,7 +945,7 @@
     "name": "PEL REF (PRGD-2550 MAROON BLAZE)",
     "price": 80399.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-2550-maroon-blaze",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL REF (PRINVO-2000 SILVER MOONLIGHT) VCM INVERTER",
@@ -993,7 +993,7 @@
     "name": "PEL REF (PRINVOGD-2550 MAROON BLAZE) FLAT GLASS INVERTER",
     "price": 93900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvogd-2550-maroon-blaze-flat-glass-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL REF (PRGD-6460 RED BLAZE)",
@@ -1245,7 +1245,7 @@
     "name": "HAIER REF HRF-276 IPRA (RED)",
     "price": 78000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-276-ipra-red",
-    "available": true
+    "available": false
   },
   {
     "name": "DAWLANCE REF 9191 ACCE CORAL RED",
@@ -1335,7 +1335,7 @@
     "name": "Kenwood Microwave Oven (MWP-25.000BK)",
     "price": 30000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-microwave-oven-mwp-25-000bk",
-    "available": true
+    "available": false
   },
   {
     "name": "HOMAGE MICROWAVE OVEN (HDG-2313B)",
@@ -1587,7 +1587,7 @@
     "name": "CANON KITCHEN HOB (HB-915 G2)",
     "price": 40700.0,
     "url": "https://japanelectronics.com.pk/products/canon-kitchen-hob-hb-915-g2",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Floor Standing AC 2.0 Ton KES-2452 FHI",
@@ -2145,7 +2145,7 @@
     "name": "LG LED 65\" 65UA8450PSA (4K UHD)",
     "price": 250000.0,
     "url": "https://japanelectronics.com.pk/products/lg-led-65-65ua8450psa-4k-uhd",
-    "available": false
+    "available": true
   },
   {
     "name": "LG LED 75\" 75QNED80T6 (4K SMART)",
@@ -2377,7 +2377,7 @@
   },
   {
     "name": "Super Asia Electric & Gas Geyser 35 Gallon (GEH-735) AI",
-    "price": 49900.0,
+    "price": 55500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-gas-geyser-35-gallon-geh-735-ai",
     "available": true
   },
@@ -3501,7 +3501,7 @@
     "name": "Dawlance REF 9178 LF Avante + Cloud White",
     "price": 105500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-avante-cloud-white",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance REF 9178 Graze + Gem Black",
@@ -3805,21 +3805,21 @@
   },
   {
     "name": "Super Asia E+G Geyser 55 Gallon (GEH-755)",
-    "price": 60000.0,
+    "price": 62000.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-e-g-geyser-55-gallon-geh-755",
     "available": false
   },
   {
     "name": "Super Asia Electric Geyser EH-630",
-    "price": 20500.0,
+    "price": 21500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-geyser-eh-630",
     "available": true
   },
   {
     "name": "Super Asia Electric Geyser EH-640",
-    "price": 21500.0,
+    "price": 22500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-geyser-eh-640",
-    "available": true
+    "available": false
   },
   {
     "name": "Canon Fast Electric Geyser FEWH-10 LCM",
@@ -4371,13 +4371,13 @@
     "name": "Dawlance Deep Freezer CF-91998-H Signature Inverter",
     "price": 103500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-deep-freezer-cf-91998-h-signature-inverter",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Deep Freezer CF-91997 Signature Inverter",
     "price": 99000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-deep-freezer-cf-91997-signature-inverter",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance D.Freezer DF-500DD (Inverter White)",
@@ -4449,7 +4449,7 @@
     "name": "Dawlance Deep Freezer DF-300P (Inverter)",
     "price": 79000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-deep-freezer-df-300p-inverter",
-    "available": false
+    "available": true
   },
   {
     "name": "Waves Deep Freezer WINDF-313 Inverter",
@@ -5127,7 +5127,7 @@
     "name": "JBL Sound Bar BAR-1000MK2",
     "price": 325000.0,
     "url": "https://japanelectronics.com.pk/products/jbl-sound-bar-bar-1000mk2",
-    "available": false
+    "available": true
   },
   {
     "name": "Hisense Split AC Inverter 1.5 Ton 18TV60HC T3",
@@ -5169,7 +5169,7 @@
     "name": "TCL LED 43\" 43P79L",
     "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-43-43p79l",
-    "available": true
+    "available": false
   },
   {
     "name": "Gree Split AC Inverter 2.0 Ton 24PITH17W",
@@ -5211,7 +5211,7 @@
     "name": "Dawlance LED 55\" Prismax Google TV (Q LED)",
     "price": 104900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-led-55-prismax-google-tv-q-led",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance LED 50\" Prismax Google TV (Q LED)",
@@ -5259,7 +5259,7 @@
     "name": "Dawlance Water Dispenser DBD-1035",
     "price": 50000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-water-dispenser-dbd-1035",
-    "available": false
+    "available": true
   },
   {
     "name": "Nasgas Water Dispenser NWD-200 Black",
@@ -5679,7 +5679,7 @@
     "name": "TCL AC 2.0 Ton Split Inverter TAC-24T5-SMT-S",
     "price": 213000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-ac-2-0-ton-split-inverter-tac-24t5-smt-s",
-    "available": true
+    "available": false
   },
   {
     "name": "Nasgas Room Air Cooler NAC-9400 (Copper)",
@@ -5763,7 +5763,7 @@
     "name": "Dawlance Side By Side Refrigerator DW 9055 INOX",
     "price": 245000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-side-by-side-refrigerator-dw-9055-inox",
-    "available": false
+    "available": true
   },
   {
     "name": "LG Top Mount Refrigerator GN-H702HMHZ",
@@ -5901,13 +5901,13 @@
     "name": "Dawlance Deep Freezer CF-91998 Inverter (Grey)",
     "price": 103500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-deep-freezer-cf-91998-inverter-grey",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Refrigerator 9149 WB Avante Pearl Burgundy (GD)",
     "price": 73500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9149-wb-avante-pearl-burgundy-gd",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Refrigerator 9149 WB Avante Pearl Red (GD)",
@@ -6793,7 +6793,7 @@
   },
   {
     "name": "Super Asia Electric Geyser SEH-11",
-    "price": 20000.0,
+    "price": 17500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-geyser-seh-11",
     "available": true
   },
@@ -6805,19 +6805,19 @@
   },
   {
     "name": "Super Asia Electric Geyser MEH-50 Mega Series",
-    "price": 41900.0,
+    "price": 43500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-geyser-meh-50-mega-series",
     "available": false
   },
   {
     "name": "Super Asia Electric Geyser MEH-30 Mega Series",
-    "price": 38900.0,
+    "price": 39000.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-geyser-meh-30-mega-series",
     "available": true
   },
   {
     "name": "Super Asia Electric Geyser EH-670",
-    "price": 24900.0,
+    "price": 25900.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-geyser-eh-670",
     "available": true
   },
@@ -7749,7 +7749,7 @@
     "name": "Dawlance No Frost Ref DMD-7950 Inox",
     "price": 240000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dmd-7950-inox",
-    "available": false
+    "available": true
   },
   {
     "name": "Homage Washing Machine HW-49102 Glass Gray Diamond",
@@ -7941,7 +7941,7 @@
     "name": "Enviro Air Purifier (EAP-2000)",
     "price": 32500.0,
     "url": "https://japanelectronics.com.pk/products/enviro-air-purifier-eap-2000",
-    "available": true
+    "available": false
   },
   {
     "name": "Cherry Air Purifier (CAP-400 Pro)",
@@ -8481,7 +8481,7 @@
     "name": "Dawlance REF 9173 WB E-Chrome Metallic Grey",
     "price": 82000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9173-wb-e-chrome-metallic-grey",
-    "available": false
+    "available": true
   },
   {
     "name": "LG Dish Washer (DFC513FV Silver)",
@@ -8953,7 +8953,7 @@
   },
   {
     "name": "Westpoint Blender & Grinder (WF-308 Black)",
-    "price": 8500.0,
+    "price": 8900.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-blender-grinder-wf-308-black",
     "available": true
   },
@@ -9399,7 +9399,7 @@
     "name": "Westpoint Air Fryer (WF-5253)",
     "price": 24600.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-air-fryer-wf-5253",
-    "available": false
+    "available": true
   },
   {
     "name": "Westpoint Air Fryer (WF-4256)",
@@ -9951,7 +9951,7 @@
     "name": "Electrolux SBS Ref 581BG (Black)",
     "price": 284999.0,
     "url": "https://japanelectronics.com.pk/products/electrolux-sbs-ref-581bg-black",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Split AC Inverter 2.0 Ton HSU-24HFAB (T3) Grey",
@@ -10053,7 +10053,7 @@
     "name": "Haier Split AC Inverter 1.5 Ton HSU-19HFCS023DC (White)",
     "price": 127000.0,
     "url": "https://japanelectronics.com.pk/products/haier-split-ac-inverter-1-5-ton-hsu-19hfcs",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Split AC Inverter 1.5 Ton HSU-19HFCP023DC (White)",
@@ -10857,7 +10857,7 @@
     "name": "Panasonic Electric Kettle NC-K101",
     "price": 14500.0,
     "url": "https://japanelectronics.com.pk/products/panasonic-electric-kettle-nc-k101",
-    "available": true
+    "available": false
   },
   {
     "name": "Panasonic Blender 5421 (Ice Crusher)",
@@ -11373,7 +11373,7 @@
     "name": "Dawlance Microwave Oven DW-210 S Pro",
     "price": 17200.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-microwave-oven-dw-210-s-pro",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Washing Machine DW 9200 CFL",
@@ -11565,7 +11565,7 @@
     "name": "Dawlance Water Dispenser WD-1051 Silver",
     "price": 42000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-water-dispenser-wd-1051-silver",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Water Dispenser WD-1051 Cloud White",
@@ -12123,7 +12123,7 @@
     "name": "Dawlance Microwave Oven DW-550-AF Air Fryer Black",
     "price": 45500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-microwave-oven-dw-550-af-air-fryer-black",
-    "available": true
+    "available": false
   },
   {
     "name": "Sony Sound Bar HT-S700RF",
@@ -12369,7 +12369,7 @@
     "name": "ANEX Hand Blender 128",
     "price": 8290.0,
     "url": "https://japanelectronics.com.pk/products/anex-hand-blender-128",
-    "available": true
+    "available": false
   },
   {
     "name": "Anex Electric Kettle 4057",
@@ -12585,7 +12585,7 @@
     "name": "Haier Deep Freezer HDF-545DD",
     "price": 125500.0,
     "url": "https://japanelectronics.com.pk/products/haier-deep-freezer-hdf-545dd",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier AC Split Inverter 1.5 Ton HSU-18HFMCE (White)",

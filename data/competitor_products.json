@@ -343,7 +343,7 @@
   },
   {
     "name": "HAIER LED 55\" 55S81GUX (Q LED)",
-    "price": 127000.0,
+    "price": 130000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-55-55s81gux-q-led",
     "available": true
   },
@@ -361,13 +361,13 @@
   },
   {
     "name": "Haier LED 55\" 55S80GUX (QLED)",
-    "price": 127000.0,
+    "price": 130000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-55-55s80gux-qled",
     "available": true
   },
   {
     "name": "Haier LED 50\" 50S81GFX (QLED)",
-    "price": 91000.0,
+    "price": 93000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-50-50s81gfx-qled",
     "available": true
   },
@@ -861,7 +861,7 @@
     "name": "PEL Ref (PRGD-22270 Red Blaze)",
     "price": 113900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-22270-red-blaze",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL Ref (PRINVOGDDT-22270 CGD Silver Strip Black) Digitron Ultra Inverter",
@@ -1183,7 +1183,7 @@
   },
   {
     "name": "Haier Ref HRF-316 IDRGA",
-    "price": 93000.0,
+    "price": 92000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-316-idrga",
     "available": true
   },
@@ -1201,7 +1201,7 @@
   },
   {
     "name": "HAIER REF HRF-316 IDGA",
-    "price": 93000.0,
+    "price": 92000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-316-idga",
     "available": true
   },
@@ -1345,13 +1345,13 @@
   },
   {
     "name": "HAIER MICROWAVE OVEN (HMW-26MBH)",
-    "price": 24000.0,
+    "price": 25000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-26mbh",
     "available": true
   },
   {
     "name": "HAIER MICROWAVE OVEN (HMW-45DGM SILVER)",
-    "price": 43500.0,
+    "price": 44500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-45dgm-silver",
     "available": true
   },
@@ -1903,7 +1903,7 @@
   },
   {
     "name": "Samsung LED 65\" QA-65Q6FAAUSMN",
-    "price": 245900.0,
+    "price": 237900.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-65-qa-65q6faausmn",
     "available": true
   },
@@ -1921,7 +1921,7 @@
   },
   {
     "name": "Haier LED 55\" 55K85GUX",
-    "price": 118000.0,
+    "price": 121000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-55-55k85gux",
     "available": false
   },
@@ -1975,25 +1975,25 @@
   },
   {
     "name": "Haier LED 65\" 65S80GUX (Q LED)",
-    "price": 190000.0,
+    "price": 191000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-65-65s80gux-q-led",
     "available": true
   },
   {
     "name": "Haier LED 75\" 75K85FUX (4K + SMART)",
-    "price": 217999.0,
+    "price": 217900.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-75-75k85fux-4k-smart",
     "available": false
   },
   {
     "name": "Haier LED 50\" 50S80GFX (Q LED)",
-    "price": 91000.0,
+    "price": 93000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-50-50s80gfx-q-led",
     "available": true
   },
   {
     "name": "Haier LED 50\" 50S80GUX (Q LED)",
-    "price": 107000.0,
+    "price": 109000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-50-50s80gux-q-led",
     "available": true
   },
@@ -2043,13 +2043,13 @@
     "name": "Kenwood Split AC Inverter 1.0 Ton KGP-12C01S T3 (Glory Pro)",
     "price": 98999.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-0-ton-kgp-12c01s-t3-glory-pro",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Split AC Inverter 1.0 Ton KLU-12B03S T3 (Luxury Ultra)",
     "price": 130000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-0-ton-klu-12b03s-t3-luxury-ultra",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Split AC Inverter 1.0 Ton KLP-12B02S T3 (Luxury Pro)",
@@ -2533,7 +2533,7 @@
   },
   {
     "name": "Beetro Food Processor BFP-2150 Black (Unbreakable Jug)",
-    "price": 16900.0,
+    "price": 19900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-food-processor-bfp-2150-black-unbreakable-jug",
     "available": true
   },
@@ -3105,7 +3105,7 @@
     "name": "Haier Air Fryer (HAF-50DB Digital)",
     "price": 21500.0,
     "url": "https://japanelectronics.com.pk/products/haier-air-fryer-haf-50db-digital",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Air Fryer (HAF-50MB)",
@@ -3277,7 +3277,7 @@
   },
   {
     "name": "HAIER MICROWAVE OVEN (HMW-26MGH)",
-    "price": 24000.0,
+    "price": 25000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-26mgh",
     "available": true
   },
@@ -3465,13 +3465,13 @@
     "name": "Gree Split AC Inverter 1.5 Ton GS-18AITH24W-T3",
     "price": 257500.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-5-ton-gs-18aith24w-t3",
-    "available": false
+    "available": true
   },
   {
     "name": "Gree Split AC Inverter 1.5 Ton GS-18AITH24S-T3",
     "price": 257500.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-5-ton-gs-18aith24s-t3",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance REF 9193 Acce Pro Meadow Green",
@@ -3813,7 +3813,7 @@
     "name": "Super Asia Electric Geyser EH-630",
     "price": 21500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-geyser-eh-630",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia Electric Geyser EH-640",
@@ -3871,25 +3871,25 @@
   },
   {
     "name": "Haier Microwave Oven (HMW-20MXP3)",
-    "price": 14000.0,
+    "price": 14500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20mxp3",
     "available": true
   },
   {
     "name": "Haier Microwave Oven (HMW-20MPS)",
-    "price": 14000.0,
+    "price": 14500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20mps",
     "available": true
   },
   {
     "name": "Haier Microwave Oven (HMW-20MHES)",
-    "price": 16500.0,
+    "price": 17500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20mhes",
     "available": true
   },
   {
     "name": "Haier Microwave Oven (HMW-20DGS)",
-    "price": 22000.0,
+    "price": 23000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20dgs",
     "available": true
   },
@@ -3925,13 +3925,13 @@
   },
   {
     "name": "Haier Microwave Oven HMW-20MX11",
-    "price": 16900.0,
+    "price": 18000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20mx11",
     "available": true
   },
   {
     "name": "Haier Microwave Oven HMW-20MX12",
-    "price": 17500.0,
+    "price": 18000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20mx12",
     "available": true
   },
@@ -3949,7 +3949,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Excel 30",
-    "price": 150000.0,
+    "price": 108500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-excel-30",
     "available": false
   },
@@ -4195,7 +4195,7 @@
   },
   {
     "name": "Haier Digital Inverter Refrigerator HRF-316 IARA+ Red",
-    "price": 93000.0,
+    "price": 92000.0,
     "url": "https://japanelectronics.com.pk/products/haier-digital-inverter-refrigerator-hrf-316-iara-red",
     "available": true
   },
@@ -5259,7 +5259,7 @@
     "name": "Dawlance Water Dispenser DBD-1035",
     "price": 50000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-water-dispenser-dbd-1035",
-    "available": true
+    "available": false
   },
   {
     "name": "Nasgas Water Dispenser NWD-200 Black",
@@ -5485,7 +5485,7 @@
   },
   {
     "name": "TCL AC 1.5 Ton Split Inverter TAC-18HEF-2",
-    "price": 137000.0,
+    "price": 127800.0,
     "url": "https://japanelectronics.com.pk/products/tcl-ac-1-5-ton-split-inverter-tac-18hef-2",
     "available": false
   },
@@ -5659,7 +5659,7 @@
   },
   {
     "name": "Dawlance Floor Standing Inverter 2.0 Ton Glamour + 45",
-    "price": 231900.0,
+    "price": 216100.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-floor-standing-inverter-2-0-ton-glamour-45",
     "available": false
   },
@@ -5695,7 +5695,7 @@
   },
   {
     "name": "Haier Refrigerator HRF-316 IFRA Digital Inverter (RED)",
-    "price": 96000.0,
+    "price": 95000.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-316-ifra-digital-inverter-red",
     "available": true
   },
@@ -6021,7 +6021,7 @@
     "name": "Homage Water Dispenser HWD-49332 Black",
     "price": 31200.0,
     "url": "https://japanelectronics.com.pk/products/homage-water-dispenser-hwd-49332-black",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Hand Mixer HMP-20WH",
@@ -6465,7 +6465,7 @@
     "name": "Haier Spinner HWS 60-50 (Cyan Black)",
     "price": 18500.0,
     "url": "https://japanelectronics.com.pk/products/haier-spinner-hws-60-50-cyan-black",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Split AC Inverter 1.5 Ton HSU-19HFPAA (Black)",
@@ -7543,7 +7543,7 @@
   },
   {
     "name": "Haier Refrigerator HRF-316 IAPA+ (Purple)",
-    "price": 93000.0,
+    "price": 92000.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-316-iapa-purple",
     "available": true
   },
@@ -7725,7 +7725,7 @@
     "name": "Haier Two Door Refrigerator HRF-346 IPGA Green",
     "price": 91000.0,
     "url": "https://japanelectronics.com.pk/products/haier-two-door-refrigerator-hrf-346-ipga-green",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier smart Inverter Refrigerator HRF-346 IPRA Red",
@@ -7755,11 +7755,11 @@
     "name": "Homage Washing Machine HW-49102 Glass Gray Diamond",
     "price": 29800.0,
     "url": "https://japanelectronics.com.pk/products/homage-washing-machine-hw-49102-glass-gray-diamond",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier LED 43\" 43S81EUX (Q LED)",
-    "price": 91000.0,
+    "price": 93000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-43-43s81eux-q-led",
     "available": true
   },
@@ -7843,7 +7843,7 @@
   },
   {
     "name": "SAMSUNG LED 65\" CY-65U8000FUSMM (4K + SMART)",
-    "price": 215900.0,
+    "price": 224900.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-65-65u8000f",
     "available": true
   },
@@ -7861,7 +7861,7 @@
   },
   {
     "name": "TCL LED 75\" 75C7K",
-    "price": 599900.0,
+    "price": 595500.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-75-75c7k",
     "available": false
   },
@@ -8005,7 +8005,7 @@
   },
   {
     "name": "Samsung LED 75\" QA-75Q7FAAUSMM",
-    "price": 409900.0,
+    "price": 389900.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-75-qa-75q7faausmm",
     "available": true
   },
@@ -8023,13 +8023,13 @@
   },
   {
     "name": "Samsung LED 65\" QA-65Q7FAAUSMM",
-    "price": 264999.0,
+    "price": 262999.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-65-qa-65q7faausmm",
     "available": true
   },
   {
     "name": "Samsung LED 55\" QA-55Q7FAAUSMM",
-    "price": 185999.0,
+    "price": 183999.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-55-qa-55q7faausmm",
     "available": true
   },
@@ -8065,13 +8065,13 @@
   },
   {
     "name": "Haier LED 55\" 55M80FUX",
-    "price": 149999.0,
+    "price": 155000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-55-55m80fux",
     "available": true
   },
   {
     "name": "Haier LED 55\" 55K85FUX",
-    "price": 118000.0,
+    "price": 121000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-55-55k85fux",
     "available": false
   },
@@ -8983,31 +8983,31 @@
   },
   {
     "name": "Haier Microwave Oven (HMW-32300S)",
-    "price": 35500.0,
+    "price": 37000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-32300s",
     "available": true
   },
   {
     "name": "Haier Microwave Oven (HMW-32300B)",
-    "price": 35500.0,
+    "price": 37000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-32300b",
     "available": true
   },
   {
     "name": "Haier Microwave Oven (HMW-25MXP9)",
-    "price": 22500.0,
+    "price": 23000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-25mxp9",
     "available": true
   },
   {
     "name": "Haier Microwave Oven (HMW-20MPB)",
-    "price": 14000.0,
+    "price": 14500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20mpb",
     "available": true
   },
   {
     "name": "Haier Microwave Oven (HMW-20DSS)",
-    "price": 18000.0,
+    "price": 19500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20dss",
     "available": true
   },
@@ -9103,7 +9103,7 @@
   },
   {
     "name": "Beetro Blender & Grinder BGB-353",
-    "price": 5900.0,
+    "price": 6900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-blender-grinder-bgb-353",
     "available": true
   },
@@ -9135,7 +9135,7 @@
     "name": "Super Asia TAWM (SA-809G Graphite) Metal",
     "price": 60000.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-tawm-sa-809g-graphite-metal",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia TAWM (SA-809G Black) Metal",
@@ -9193,7 +9193,7 @@
   },
   {
     "name": "Kenwood Split AC Inverter 2.0 Ton KEL-2470",
-    "price": 230000.0,
+    "price": 230200.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-2-0-ton-kel-2470",
     "available": false
   },
@@ -9559,7 +9559,7 @@
   },
   {
     "name": "Haier TAWM (HWM 150-316S6)",
-    "price": 91500.0,
+    "price": 89500.0,
     "url": "https://japanelectronics.com.pk/products/haier-tawm-hwm-150-316s6",
     "available": true
   },
@@ -9733,7 +9733,7 @@
   },
   {
     "name": "TCL Split AC Inverter 1.0 Ton TAC-12T3 PRO D2",
-    "price": 116900.0,
+    "price": 120200.0,
     "url": "https://japanelectronics.com.pk/products/tcl-split-ac-inverter-1-0-ton-tac-12t3-pro-d2",
     "available": false
   },
@@ -9811,13 +9811,13 @@
   },
   {
     "name": "Haier LED 65\" 65S81EUX (Q LED)",
-    "price": 190000.0,
+    "price": 191000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-65-65s81eux-q-led",
     "available": true
   },
   {
     "name": "Haier LED 65\" 65S80EUX (Q LED)",
-    "price": 190000.0,
+    "price": 191000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-65-65s80eux-q-led",
     "available": false
   },
@@ -9841,7 +9841,7 @@
   },
   {
     "name": "Haier LED 43\" 43S80EUX (Q LED)",
-    "price": 91000.0,
+    "price": 93000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-43-43s80eux-q-led",
     "available": true
   },
@@ -9853,19 +9853,19 @@
   },
   {
     "name": "Haier LED 55\" 55S81EUX (Q LED)",
-    "price": 127000.0,
+    "price": 130000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-55-55s81eux-q-led",
     "available": true
   },
   {
     "name": "Haier LED 50\" 50S81EUX (Q LED)",
-    "price": 107000.0,
+    "price": 109000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-50-50s81eux-q-led",
     "available": false
   },
   {
     "name": "TCL LED 55\" 55P6K (4K UHD)",
-    "price": 110000.0,
+    "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-55-55p6k-4k-uhd",
     "available": false
   },
@@ -9979,7 +9979,7 @@
   },
   {
     "name": "TCL Split AC Inverter 1.5 Ton TAC-18T3 Pro 2",
-    "price": 154100.0,
+    "price": 147700.0,
     "url": "https://japanelectronics.com.pk/products/tcl-split-ac-inverter-1-5-ton-tac-18t3-pro-2",
     "available": false
   },
@@ -10087,7 +10087,7 @@
   },
   {
     "name": "Haier Split AC Inverter 1.5 Ton HSU-20HJUV",
-    "price": 208000.0,
+    "price": 199900.0,
     "url": "https://japanelectronics.com.pk/products/haier-split-ac-inverter-1-5-ton-hsu-20hjuv",
     "available": true
   },
@@ -10123,7 +10123,7 @@
   },
   {
     "name": "TCL Split AC Inverter 1.5 Ton TAC-18T3 Pro D2",
-    "price": 154100.0,
+    "price": 147800.0,
     "url": "https://japanelectronics.com.pk/products/tcl-split-ac-inverter-1-5-ton-tac-18t3-pro-d2",
     "available": false
   },
@@ -10183,13 +10183,13 @@
   },
   {
     "name": "ECOSTAR LED 55\" CX-55Q966 (Q-LED)",
-    "price": 109900.0,
+    "price": 111200.0,
     "url": "https://japanelectronics.com.pk/products/ecostar-led-55-cx-55q966-q-led",
     "available": false
   },
   {
     "name": "Haier Split AC Inverter 1.0 Ton HSU-12HJUV (Golden)",
-    "price": 135600.0,
+    "price": 124400.0,
     "url": "https://japanelectronics.com.pk/products/haier-split-ac-inverter-1-0-ton-hsu-12hjuv-golden-1",
     "available": false
   },
@@ -10261,7 +10261,7 @@
   },
   {
     "name": "Kenwood Split AC Inverter 1.5 Ton KEL-1870 Eluxury Pro T3",
-    "price": 155900.0,
+    "price": 156400.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-5-ton-kel-1870-eluxury-pro-t3",
     "available": false
   },
@@ -10351,7 +10351,7 @@
   },
   {
     "name": "Beetro Blender & Grinder BGB-352 (2 IN 1 )",
-    "price": 4900.0,
+    "price": 5900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-blender-grinder-bgb-352-2-in-1",
     "available": true
   },
@@ -10477,7 +10477,7 @@
   },
   {
     "name": "Haier LED 50\" 50S80EUX (Q LED)",
-    "price": 107000.0,
+    "price": 109000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-50-50s80eux-q-led",
     "available": false
   },
@@ -10549,7 +10549,7 @@
   },
   {
     "name": "Haier LED 55\" H55S80EUX",
-    "price": 127000.0,
+    "price": 130000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-55-h55s80eux",
     "available": true
   },
@@ -10591,13 +10591,13 @@
   },
   {
     "name": "Haier Microwave Oven HMW-30AFS",
-    "price": 51500.0,
+    "price": 53000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-30afs",
     "available": true
   },
   {
     "name": "Haier Microwave Oven HMW-23200",
-    "price": 29000.0,
+    "price": 29500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-23200-grill",
     "available": true
   },
@@ -10741,7 +10741,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna 30 (Milky White Plain)",
-    "price": 159900.0,
+    "price": 152200.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-30-milky-white-plain",
     "available": false
   },
@@ -10927,7 +10927,7 @@
   },
   {
     "name": "Haier Microwave Oven HMW-28100",
-    "price": 33000.0,
+    "price": 34000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-28100",
     "available": true
   },
@@ -10951,7 +10951,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna 30 (Plain Silver)",
-    "price": 158000.0,
+    "price": 120500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-30-plain-silver",
     "available": false
   },
@@ -11389,7 +11389,7 @@
   },
   {
     "name": "Haier Refrigerator HRF-316 IFGA",
-    "price": 96000.0,
+    "price": 95000.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-316-ifga",
     "available": true
   },
@@ -11497,7 +11497,7 @@
   },
   {
     "name": "LG Dish Washer DFB-425FP",
-    "price": 220000.0,
+    "price": 239900.0,
     "url": "https://japanelectronics.com.pk/products/lg-dish-washer-dfb-425fp",
     "available": false
   },
@@ -11823,7 +11823,7 @@
     "name": "Beetro Gas Geyser 35 Gallon (FG-35 9/10 Gauge) Auto Ignition",
     "price": 74600.0,
     "url": "https://japanelectronics.com.pk/products/beetro-gas-geyser-35-gallon-fg-35-9-10-gauge-auto-ignition",
-    "available": false
+    "available": true
   },
   {
     "name": "Beetro Gas Geyser 35 Gallon (FG-35 16/12 Gauge) Auto Ignition",
@@ -11857,7 +11857,7 @@
   },
   {
     "name": "Haier Microwave Oven HMN-62MX80",
-    "price": 50000.0,
+    "price": 51000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmn-62mx80",
     "available": true
   },
@@ -11875,7 +11875,7 @@
   },
   {
     "name": "Haier Microwave Oven HGL-30100",
-    "price": 44500.0,
+    "price": 46000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hgl-30100",
     "available": true
   },
@@ -11949,7 +11949,7 @@
     "name": "Beetro Cooking Range 34\" (WB-9999) 5 BRN GLS Top S.Door (Timer)",
     "price": 96900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-9999-5-brn-gls-top-s-door-timer",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-8000) 3 BRN GLS Top S.Door",
@@ -12163,7 +12163,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna 30 (Textured White)",
-    "price": 159900.0,
+    "price": 121300.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-30",
     "available": false
   },
@@ -12441,7 +12441,7 @@
     "name": "LG Automatic Washing Machine F0L9DGP2S",
     "price": 382000.0,
     "url": "https://japanelectronics.com.pk/products/lg-automatic-washing-machine-f0l9dgp2s",
-    "available": false
+    "available": true
   },
   {
     "name": "LG Automatic Washing Machine F0L2CRV2T2C",

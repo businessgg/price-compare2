@@ -1,5 +1,11 @@
 [
   {
+    "name": "DeLonghi DEDICA Pump Espresso (EC-685 Silver)",
+    "price": 39999.0,
+    "url": "https://japanelectronics.com.pk/products/delonghi-dedica-pump-espresso-ec-685-silver",
+    "available": true
+  },
+  {
     "name": "Super Asia Instant Gas Geyser GH-206 DI",
     "price": 18000.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-instant-gas-geyser-6ltrs-gh-206-di",
@@ -51,7 +57,7 @@
     "name": "Orient LED 55 Inch Nexus 55s (QLED) Silver",
     "price": 115900.0,
     "url": "https://japanelectronics.com.pk/products/orient-led-55-inch-nexus-55s-qled-silver",
-    "available": true
+    "available": false
   },
   {
     "name": "test",
@@ -583,7 +589,7 @@
   },
   {
     "name": "KENWOOD FAWM (KWM-10005FAT DG)",
-    "price": 99900.0,
+    "price": 92300.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-tawm-kwm-10005fat-dg",
     "available": false
   },
@@ -601,7 +607,7 @@
   },
   {
     "name": "Haier TAWM (HWM 100-1269S6 Grey)",
-    "price": 48900.0,
+    "price": 47900.0,
     "url": "https://japanelectronics.com.pk/products/haier-tawm-hwm-100-1269s6-grey",
     "available": true
   },
@@ -657,7 +663,7 @@
     "name": "Haier FAWM (HW 120-BP12357S8)",
     "price": 170000.0,
     "url": "https://japanelectronics.com.pk/products/haier-fawm-hw-120-bp12357s8-1",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier TAWM (HWM-110-B688S8)",
@@ -751,7 +757,7 @@
   },
   {
     "name": "PEL REF (PRGD-21860 PURPLE BLAZE)",
-    "price": 106900.0,
+    "price": 96900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-21860-purple-blaze",
     "available": false
   },
@@ -793,13 +799,13 @@
   },
   {
     "name": "PEL REF (PRCGD-22260 RED BLAZE) CURVED GLASS",
-    "price": 118900.0,
+    "price": 107500.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prcgd-22260-red-blaze-curved-glass",
     "available": false
   },
   {
     "name": "PEL REF (PRGD-6360 RED BLAZE)",
-    "price": 95900.0,
+    "price": 87900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-6360-red-blaze",
     "available": false
   },
@@ -925,7 +931,7 @@
   },
   {
     "name": "PEL REF (PRDT-6360 SILVER STRIP GREY) DIGITRON INVERTERON",
-    "price": 107900.0,
+    "price": 102900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prdt-6360-silver-strip-grey-digitron-inverteron",
     "available": false
   },
@@ -961,7 +967,7 @@
   },
   {
     "name": "PEL REF (PRINVOGDDT-6360 SILVER STRIP GREY) DIGITRON INVERTERON",
-    "price": 107900.0,
+    "price": 97900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvogddt-6360-silver-strip-grey-digitron-inverteron",
     "available": false
   },
@@ -1009,7 +1015,7 @@
   },
   {
     "name": "PEL REF (PRGD-21860 RED BLAZE)",
-    "price": 106900.0,
+    "price": 96900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-21860-red-blaze",
     "available": false
   },
@@ -1063,7 +1069,7 @@
   },
   {
     "name": "LG REFRIGERATOR SIDE BY SIDE GC-J267SLSS",
-    "price": 690000.0,
+    "price": 593000.0,
     "url": "https://japanelectronics.com.pk/products/lg-refrigerator-side-by-side-gc-j267slss",
     "available": false
   },
@@ -1255,7 +1261,7 @@
   },
   {
     "name": "DAWLANCE REF 9193 LF AVANTE DIAMOND PURPLE",
-    "price": 108500.0,
+    "price": 95000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9193-lf-avante-diamond-purple",
     "available": false
   },
@@ -1513,7 +1519,7 @@
   },
   {
     "name": "HAIER KITCHEN HOOD (HCH-T3905S)",
-    "price": 85000.0,
+    "price": 63900.0,
     "url": "https://japanelectronics.com.pk/products/haier-kitchen-hood-hch-t3905s",
     "available": false
   },
@@ -1543,7 +1549,7 @@
   },
   {
     "name": "HAIER KITCHEN HOB (HCC-832DGS)",
-    "price": 51000.0,
+    "price": 40900.0,
     "url": "https://japanelectronics.com.pk/products/haier-kitchen-hob-hcc-832dgs",
     "available": false
   },
@@ -1573,7 +1579,7 @@
   },
   {
     "name": "DAWLANCE KITCHEN HOB (DHG 590 BI)",
-    "price": 68500.0,
+    "price": 65900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-kitchen-hob-dhg-590-bi",
     "available": true
   },
@@ -1585,7 +1591,7 @@
   },
   {
     "name": "CANON KITCHEN HOB (HB-915 G2)",
-    "price": 40700.0,
+    "price": 35900.0,
     "url": "https://japanelectronics.com.pk/products/canon-kitchen-hob-hb-915-g2",
     "available": false
   },
@@ -1597,7 +1603,7 @@
   },
   {
     "name": "CANON BUILT IN MICROWAVE OVEN (BMO-25E)",
-    "price": 99900.0,
+    "price": 88900.0,
     "url": "https://japanelectronics.com.pk/products/canon-built-in-microwave-oven-bmo-25e",
     "available": true
   },
@@ -1615,13 +1621,13 @@
   },
   {
     "name": "CANON KITCHEN HOB (HB-CA-01) 3 BRN S.STEEL",
-    "price": 16700.0,
+    "price": 19900.0,
     "url": "https://japanelectronics.com.pk/products/canon-kitchen-hob-hb-ca-01-3-brn-s-steel",
     "available": true
   },
   {
     "name": "CANON BUILT IN MWO (BMO-195125 BG)",
-    "price": 69300.0,
+    "price": 62900.0,
     "url": "https://japanelectronics.com.pk/products/canon-built-in-mwo-bmo-195125-bg",
     "available": true
   },
@@ -1639,31 +1645,31 @@
   },
   {
     "name": "CANON GAS HOB (CHA-BGH-120760G-3B-B-33 GL)",
-    "price": 32500.0,
+    "price": 35900.0,
     "url": "https://japanelectronics.com.pk/products/canon-gas-hob-cha-bgh-120760g-3b-b-33-gl",
     "available": false
   },
   {
     "name": "CANON KITCHEN HOOD KRH-BB29",
-    "price": 33500.0,
+    "price": 30900.0,
     "url": "https://japanelectronics.com.pk/products/canon-kitchen-hood-krh-bb29",
     "available": false
   },
   {
     "name": "BOSCH KITCHEN HOB (PCQ9B5O90M)",
-    "price": 135000.0,
+    "price": 135900.0,
     "url": "https://japanelectronics.com.pk/products/bosch-kitchen-hob-pcq9b5o90m",
     "available": false
   },
   {
     "name": "BOSCH BUILT IN MWO (BEL554S0M 25LTR)",
-    "price": 139000.0,
+    "price": 139900.0,
     "url": "https://japanelectronics.com.pk/products/bosch-built-in-mwo-bel554s0m-25ltr",
     "available": false
   },
   {
     "name": "BOSCH KITCHEN HOOD (DWB94BC51B) SS",
-    "price": 138000.0,
+    "price": 139900.0,
     "url": "https://japanelectronics.com.pk/products/bosch-kitchen-hood-dwb94bc51b-ss",
     "available": false
   },
@@ -2479,7 +2485,7 @@
   },
   {
     "name": "WESTPOINT HAND BLENDER (WF-9934)",
-    "price": 7200.0,
+    "price": 10500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-hand-blender-wf-9934",
     "available": false
   },
@@ -2661,7 +2667,7 @@
     "name": "PEL D.Freezer (PDIN70-180 Inverter On)",
     "price": 111900.0,
     "url": "https://japanelectronics.com.pk/products/pel-d-freezer-pdin70-180-inverter-on",
-    "available": false
+    "available": true
   },
   {
     "name": "PEL D.Freezer (PDFT70-155 Pro Freeze) Light Grey",
@@ -2977,7 +2983,7 @@
   },
   {
     "name": "Philips Food Processor HR-7301",
-    "price": 27900.0,
+    "price": 21500.0,
     "url": "https://japanelectronics.com.pk/products/philips-food-processor-hr-7301",
     "available": false
   },
@@ -3111,7 +3117,7 @@
     "name": "Haier Air Fryer (HAF-50MB)",
     "price": 18500.0,
     "url": "https://japanelectronics.com.pk/products/haier-air-fryer-haf-50mb",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier D.Freezer (HDF-345 IG Star Inverter Grey)",
@@ -3603,7 +3609,7 @@
     "name": "Kenwood Split AC Inverter 1.5 Ton KGP-18C01S T3 (Glory Pro)",
     "price": 121000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-5-ton-kgp-18c01s-t3-glory-pro",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna T3 30 (Milky White Plain)",
@@ -3625,7 +3631,7 @@
   },
   {
     "name": "Super Asia Room Air Cooler ECM-5000 Plus (Inverter)",
-    "price": 41600.0,
+    "price": 39900.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-room-air-cooler-ecm-5000-plus-inverter",
     "available": false
   },
@@ -3703,7 +3709,7 @@
   },
   {
     "name": "LG FAWM (F4R3VYG6P) 9KG",
-    "price": 192000.0,
+    "price": 178000.0,
     "url": "https://japanelectronics.com.pk/products/lg-a-w-m-f4r3vyg6p",
     "available": true
   },
@@ -3733,7 +3739,7 @@
   },
   {
     "name": "Samsung FAWM (WW90DG5U34ABFA)",
-    "price": 255000.0,
+    "price": 242900.0,
     "url": "https://japanelectronics.com.pk/products/samsung-fawm-ww90dg5u34abfa",
     "available": false
   },
@@ -3847,13 +3853,13 @@
   },
   {
     "name": "Super Asia Electric Heater QH-1010",
-    "price": 4000.0,
+    "price": 6500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-heater-qh-1010",
     "available": false
   },
   {
     "name": "Super Asia Parabolic Haloggen Heater With Fab Heater SH-1025",
-    "price": 11000.0,
+    "price": 12500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-parabolic-haloggen-heater-with-fab-heater-sh-1025",
     "available": false
   },
@@ -4051,13 +4057,13 @@
   },
   {
     "name": "Orient Refrigerator Ultron 410 (Inverter) Triangle Black 22",
-    "price": 113900.0,
+    "price": 98000.0,
     "url": "https://japanelectronics.com.pk/products/orient-refrigerator-ultron-410-inverter-triangle-black-22",
     "available": false
   },
   {
     "name": "Orient Refrigerator Ultron 380 (Inverter) Triangle Black 22",
-    "price": 111400.0,
+    "price": 96900.0,
     "url": "https://japanelectronics.com.pk/products/orient-refrigerator-ultron-380-inverter-triangle-black-22",
     "available": false
   },
@@ -4111,7 +4117,7 @@
   },
   {
     "name": "Haier Refrigerator HRF-438 EPC-01 Glass Door",
-    "price": 99999.0,
+    "price": 96900.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-438-epc-01-glass-door",
     "available": false
   },
@@ -4129,7 +4135,7 @@
   },
   {
     "name": "Dawlance Ref 9140 WB D-Solar Line Hairline Silver",
-    "price": 77500.0,
+    "price": 68800.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9140-wb-d-solar-line-hairline-silver",
     "available": false
   },
@@ -4147,7 +4153,7 @@
   },
   {
     "name": "Haier Ref HRF-538 EPCG (Charcoal Grey GD)",
-    "price": 114900.0,
+    "price": 113900.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-538-epcg-charcoal-grey-gd",
     "available": false
   },
@@ -4501,7 +4507,7 @@
   },
   {
     "name": "Caravell Water Dispenser (SFI/WD 72B/White Grey)",
-    "price": 29900.0,
+    "price": 32900.0,
     "url": "https://japanelectronics.com.pk/products/caravell-water-dispenser-sfi-wd-72b-white-grey",
     "available": false
   },
@@ -4531,13 +4537,13 @@
   },
   {
     "name": "Beetro Air Fryer (BAF-401 Digital)",
-    "price": 31300.0,
+    "price": 14500.0,
     "url": "https://japanelectronics.com.pk/products/beetro-air-fryer-baf-401-digital",
     "available": false
   },
   {
     "name": "Westpoint Air Fryer (WF-5257)",
-    "price": 37500.0,
+    "price": 38900.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-air-fryer-wf-5257",
     "available": false
   },
@@ -4561,13 +4567,13 @@
   },
   {
     "name": "Super Asia Room Air Cooler ECM-5000 Plus",
-    "price": 33400.0,
+    "price": 32900.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-room-air-cooler-ecm-5000-plus",
     "available": true
   },
   {
     "name": "Canon Room Air Cooler CA-6500 (Black)",
-    "price": 33800.0,
+    "price": 32900.0,
     "url": "https://japanelectronics.com.pk/products/canon-room-air-cooler-ca-6500-black",
     "available": false
   },
@@ -4579,19 +4585,19 @@
   },
   {
     "name": "Super Asia Room Cooler ECM-4600 Plus",
-    "price": 27000.0,
+    "price": 28900.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-room-cooler-ecm-4600-plus",
     "available": true
   },
   {
     "name": "Cherry Room Air Cooler CR-4200 AC",
-    "price": 24500.0,
+    "price": 24900.0,
     "url": "https://japanelectronics.com.pk/products/cherry-room-air-cooler-cr-4200-ac",
     "available": true
   },
   {
     "name": "Super Asia Room Air Cooler ECM-5500 Plus",
-    "price": 30900.0,
+    "price": 33900.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-room-air-cooler-ecm-5500-plus",
     "available": true
   },
@@ -4645,7 +4651,7 @@
   },
   {
     "name": "Sharp Vacuum Cleaner EC-CA2422",
-    "price": 43000.0,
+    "price": 41900.0,
     "url": "https://japanelectronics.com.pk/products/sharp-vacuum-cleaner-ec-ca2422",
     "available": true
   },
@@ -4657,7 +4663,7 @@
   },
   {
     "name": "Aardee Vacuum Cleaner ARVCD-2500",
-    "price": 19900.0,
+    "price": 18000.0,
     "url": "https://japanelectronics.com.pk/products/aardee-vacuum-cleaner-arvcd-2500",
     "available": false
   },
@@ -4717,13 +4723,13 @@
   },
   {
     "name": "Dawlance Juicer DWHJ-4002 Red & Black",
-    "price": 11400.0,
+    "price": 11500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-juicer-dwhj-4002-red-black",
     "available": true
   },
   {
     "name": "Dawlance Juicer DWHJ-4002 B",
-    "price": 11400.0,
+    "price": 11500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-juicer-dwhj-4002-b",
     "available": true
   },
@@ -4759,7 +4765,7 @@
   },
   {
     "name": "Haier Kitchen Hob (HCC-529DGS)",
-    "price": 94000.0,
+    "price": 89500.0,
     "url": "https://japanelectronics.com.pk/products/haier-kitchen-hob-hcc-529dgs",
     "available": false
   },
@@ -4795,13 +4801,13 @@
   },
   {
     "name": "Beetro Kitchen Hob (Mas-35) 3 BRN BK Steel (Sabaf)",
-    "price": 29400.0,
+    "price": 21900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hob-mas-35-3-brn-bk-steel-sabaf",
     "available": false
   },
   {
     "name": "Beetro Kitchen Hob (RD-31000 Timer) 3 BRN Steel (EPS + Safety)",
-    "price": 55200.0,
+    "price": 39900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hob-rd-31000-timer-3-brn-steel-eps-safety",
     "available": false
   },
@@ -4819,7 +4825,7 @@
   },
   {
     "name": "Haier Kitchen Hob (HCC-632DGG)",
-    "price": 29500.0,
+    "price": 31900.0,
     "url": "https://japanelectronics.com.pk/products/haier-kitchen-hob-hcc-632dgg",
     "available": false
   },
@@ -4963,7 +4969,7 @@
   },
   {
     "name": "Canon Built in Microwave Oven BMO-26 T",
-    "price": 79000.0,
+    "price": 81900.0,
     "url": "https://japanelectronics.com.pk/products/canon-built-in-microwave-oven-bmo-26-t",
     "available": false
   },
@@ -4993,7 +4999,7 @@
   },
   {
     "name": "Dawlance Built in Oven DBG 21810 S",
-    "price": 85000.0,
+    "price": 86900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-built-in-oven-dbg-21810-s",
     "available": false
   },
@@ -5563,13 +5569,13 @@
   },
   {
     "name": "ANEX Air Fryer AG-2019 Black Over Heating Protection",
-    "price": 26900.0,
+    "price": 26000.0,
     "url": "https://japanelectronics.com.pk/products/anex-air-fryer-ag2019",
     "available": false
   },
   {
     "name": "Philips Air Fryer 9200",
-    "price": 24900.0,
+    "price": 16500.0,
     "url": "https://japanelectronics.com.pk/products/philips-air-fryer-9200",
     "available": false
   },
@@ -5623,7 +5629,7 @@
   },
   {
     "name": "Westpoint Air Fryer (WF-5254)",
-    "price": 24600.0,
+    "price": 24500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-air-fryer-wf-5254",
     "available": false
   },
@@ -5683,7 +5689,7 @@
   },
   {
     "name": "Nasgas Room Air Cooler NAC-9400 (Copper)",
-    "price": 33900.0,
+    "price": 24900.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-room-air-cooler-nac-9400-copper",
     "available": false
   },
@@ -5773,7 +5779,7 @@
   },
   {
     "name": "Dawlance Refrigerator 9193 LF Avante Diamond Red (GD)",
-    "price": 108500.0,
+    "price": 97000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9193-lf-avante-diamond-red-gd",
     "available": false
   },
@@ -5785,13 +5791,13 @@
   },
   {
     "name": "Samsung Automatic Washing Machine WA90H4200SW",
-    "price": 104900.0,
+    "price": 99100.0,
     "url": "https://japanelectronics.com.pk/products/samsung-automatic-washing-machine-wa90h4200sw",
     "available": false
   },
   {
     "name": "Bosch Automatic Washing Machine WGA252X0GC",
-    "price": 280000.0,
+    "price": 258000.0,
     "url": "https://japanelectronics.com.pk/products/bosch-automatic-washing-machine-wga252x0gc",
     "available": false
   },
@@ -5815,7 +5821,7 @@
   },
   {
     "name": "Dawlance Refrigerator 9173 WB Avante Diamond Purple (GD)",
-    "price": 91500.0,
+    "price": 84900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9173-wb-avante-diamond-purple-gd",
     "available": false
   },
@@ -5839,7 +5845,7 @@
   },
   {
     "name": "Bosch Automatic Washing Machine WNA244XSGC",
-    "price": 350000.0,
+    "price": 293000.0,
     "url": "https://japanelectronics.com.pk/products/bosch-automatic-washing-machine-wna244xsgc",
     "available": false
   },
@@ -6145,7 +6151,7 @@
   },
   {
     "name": "Super Asia Room Air Cooler ECM-6500 Plus",
-    "price": 36100.0,
+    "price": 35500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-room-air-cooler-ecm-6500-plus",
     "available": false
   },
@@ -6193,7 +6199,7 @@
   },
   {
     "name": "Braun Hand Blender MQ-5245",
-    "price": 23100.0,
+    "price": 24000.0,
     "url": "https://japanelectronics.com.pk/products/braun-hand-blender-mq-5245",
     "available": false
   },
@@ -6205,13 +6211,13 @@
   },
   {
     "name": "BEETRO AIR FRYER (BOAF-601WD)",
-    "price": 32500.0,
+    "price": 24900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-air-fryer-boaf-601wd",
     "available": false
   },
   {
     "name": "BEETRO AIR FRYER (BOAF-401WD)",
-    "price": 20500.0,
+    "price": 22900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-air-fryer-boaf-401wd",
     "available": false
   },
@@ -6219,7 +6225,7 @@
     "name": "Haier Ceiling Cassette Inverter 2.0 Ton HBU-24HE/DC",
     "price": 440000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ceiling-cassette-inverter-2-0-ton-hbu-24he-dc",
-    "available": false
+    "available": true
   },
   {
     "name": "WESTPOINT ELECTRIC OVEN (WF-7500)",
@@ -6415,7 +6421,7 @@
   },
   {
     "name": "LG FAWM (F2Y1TYP6J)",
-    "price": 199000.0,
+    "price": 153000.0,
     "url": "https://japanelectronics.com.pk/products/lg-fawm-f2y1typ6j",
     "available": false
   },
@@ -6433,7 +6439,7 @@
   },
   {
     "name": "Vatti Built In Oven (VA-03)",
-    "price": 199000.0,
+    "price": 162900.0,
     "url": "https://japanelectronics.com.pk/products/vatti-built-in-oven-va-03",
     "available": true
   },
@@ -6463,7 +6469,7 @@
   },
   {
     "name": "Haier Spinner HWS 60-50 (Cyan Black)",
-    "price": 18500.0,
+    "price": 19000.0,
     "url": "https://japanelectronics.com.pk/products/haier-spinner-hws-60-50-cyan-black",
     "available": false
   },
@@ -6481,7 +6487,7 @@
   },
   {
     "name": "Haier Ref HRF-368 EPCG (Chocolate Glass Door)",
-    "price": 99000.0,
+    "price": 87900.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-368-epcg-chocolate-glass-door",
     "available": false
   },
@@ -6571,7 +6577,7 @@
   },
   {
     "name": "Canon Built in Microwave Oven BMO-2017S",
-    "price": 67700.0,
+    "price": 62900.0,
     "url": "https://japanelectronics.com.pk/products/canon-built-in-microwave-oven-bmo-2017s",
     "available": true
   },
@@ -6583,7 +6589,7 @@
   },
   {
     "name": "Nasgas Kitchen Hood KHD-355",
-    "price": 63000.0,
+    "price": 55500.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-kitchen-hood-khd-355",
     "available": true
   },
@@ -6601,7 +6607,7 @@
   },
   {
     "name": "Dawlance TAWM (DWT-255 White)",
-    "price": 54900.0,
+    "price": 58300.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-tawm-dwt-255-white",
     "available": false
   },
@@ -6667,7 +6673,7 @@
   },
   {
     "name": "Dawlance Ref 9149 WB D-Solar Line Hairline Silver",
-    "price": 83500.0,
+    "price": 71900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9149-wb-d-solar-line-hairline-silver",
     "available": false
   },
@@ -7095,7 +7101,7 @@
     "name": "Electrolux Split AC Inverter 2.0 Ton ELSAC-24K LUX Black (T3)",
     "price": 254900.0,
     "url": "https://japanelectronics.com.pk/products/electrolux-split-ac-inverter-2-0-ton-elsac-24k-lux-black-t3",
-    "available": false
+    "available": true
   },
   {
     "name": "Orient Split AC Inverter 1.0 Ton 12X Aura T3 (White)",
@@ -7201,7 +7207,7 @@
   },
   {
     "name": "ANEX Kettle (AG-4032)",
-    "price": 5500.0,
+    "price": 7900.0,
     "url": "https://japanelectronics.com.pk/products/anex-kettle-ag-4032",
     "available": false
   },
@@ -7285,7 +7291,7 @@
   },
   {
     "name": "Haier Refrigerator HRF-368 EPBW E-Star Series",
-    "price": 99000.0,
+    "price": 87900.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-368-epbw-e-star-series",
     "available": false
   },
@@ -7513,7 +7519,7 @@
   },
   {
     "name": "Haier E-Star Series Refrigerator HRF-538 EPR Red",
-    "price": 114900.0,
+    "price": 113900.0,
     "url": "https://japanelectronics.com.pk/products/haier-e-star-series-refrigerator-hrf-538-epr-red",
     "available": false
   },
@@ -7647,7 +7653,7 @@
     "name": "Beetro Electric & Gas Geyser 35 Gallon (FEG-35 16/12 Gauge)",
     "price": 70900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-35-gallon-feg-35-16-12-gauge",
-    "available": false
+    "available": true
   },
   {
     "name": "Beetro Electric & Gas Geyser 35 Gallon (FEG-35 9/10 Gauge)",
@@ -7669,7 +7675,7 @@
   },
   {
     "name": "Hitachi No Frost Refrigerator R-W760PUK-GBK \"BBK\"",
-    "price": 550000.0,
+    "price": 489900.0,
     "url": "https://japanelectronics.com.pk/products/hitachi-no-frost-refrigerator-r-w760puk-gbk-bbk",
     "available": false
   },
@@ -7705,7 +7711,7 @@
   },
   {
     "name": "Dawlance Refrigerator 9173 WB Avante Diamond Red (GD)",
-    "price": 91500.0,
+    "price": 82900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9173-wb-avante-diamond-red-gd",
     "available": false
   },
@@ -7921,13 +7927,13 @@
   },
   {
     "name": "Jet Cool Air Purifier with Fan (JP-087)",
-    "price": 70000.0,
+    "price": 59000.0,
     "url": "https://japanelectronics.com.pk/products/jet-cool-air-purifier-with-fan-jp-087",
     "available": true
   },
   {
     "name": "Gree Air Purifier GA-350W1",
-    "price": 59900.0,
+    "price": 60000.0,
     "url": "https://japanelectronics.com.pk/products/gree-air-purifier-ga-350w1",
     "available": false
   },
@@ -7939,19 +7945,19 @@
   },
   {
     "name": "Enviro Air Purifier (EAP-2000)",
-    "price": 32500.0,
+    "price": 33000.0,
     "url": "https://japanelectronics.com.pk/products/enviro-air-purifier-eap-2000",
     "available": false
   },
   {
     "name": "Cherry Air Purifier (CAP-400 Pro)",
-    "price": 34900.0,
+    "price": 35000.0,
     "url": "https://japanelectronics.com.pk/products/cherry-air-purifier-cap-400-pro",
     "available": false
   },
   {
     "name": "Canon Air Purifier (CHA-AP-01-265)",
-    "price": 35900.0,
+    "price": 32900.0,
     "url": "https://japanelectronics.com.pk/products/canon-air-purifier-cha-ap-01-265",
     "available": false
   },
@@ -8215,7 +8221,7 @@
   },
   {
     "name": "Braun Blender JB-1023",
-    "price": 18500.0,
+    "price": 20000.0,
     "url": "https://japanelectronics.com.pk/products/braun-blender-jb-1023",
     "available": false
   },
@@ -8233,7 +8239,7 @@
   },
   {
     "name": "LG Refrigerator Side By Side GM-V960NNME Mood-Up",
-    "price": 998000.0,
+    "price": 938000.0,
     "url": "https://japanelectronics.com.pk/products/lg-refrigerator-side-by-side-gm-v960nnme-mood-up",
     "available": false
   },
@@ -8281,13 +8287,13 @@
   },
   {
     "name": "Super Asia Air Purifier SAP-11",
-    "price": 53999.0,
+    "price": 57000.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-air-purifier-sap-11",
     "available": true
   },
   {
     "name": "Super Asia Air Purifier SAP-10",
-    "price": 34999.0,
+    "price": 37900.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-air-purifier-sap-10",
     "available": true
   },
@@ -8329,7 +8335,7 @@
   },
   {
     "name": "Karcher Vacuum Cleaner (KWD1W)",
-    "price": 40000.0,
+    "price": 38000.0,
     "url": "https://japanelectronics.com.pk/products/karcher-vacuum-cleaner-kwd1w",
     "available": false
   },
@@ -8371,7 +8377,7 @@
   },
   {
     "name": "Black & Decker Air Fryer (AF-700 Digital)",
-    "price": 48000.0,
+    "price": 43000.0,
     "url": "https://japanelectronics.com.pk/products/black-decker-air-fryer-af-700-digital",
     "available": false
   },
@@ -8383,19 +8389,19 @@
   },
   {
     "name": "Electrolux Air Fryer (E6AF1-720 Digital)",
-    "price": 40000.0,
+    "price": 37000.0,
     "url": "https://japanelectronics.com.pk/products/electrolux-air-fryer-e6af1-720-digital",
     "available": false
   },
   {
     "name": "Philips Handy Garment Steamer STH-3000",
-    "price": 19500.0,
+    "price": 17500.0,
     "url": "https://japanelectronics.com.pk/products/philips-handy-garment-steamer-sth-3000",
     "available": false
   },
   {
     "name": "Braun Hand Blender MQ-10.001M",
-    "price": 11900.0,
+    "price": 13300.0,
     "url": "https://japanelectronics.com.pk/products/braun-hand-blender-mq-10-001m",
     "available": false
   },
@@ -8413,7 +8419,7 @@
   },
   {
     "name": "Black & Decker Food Processor FX-825",
-    "price": 29000.0,
+    "price": 20000.0,
     "url": "https://japanelectronics.com.pk/products/black-decker-food-processor-fx-825",
     "available": false
   },
@@ -8425,7 +8431,7 @@
   },
   {
     "name": "Black & Decker Food Processor FX-822",
-    "price": 29000.0,
+    "price": 20000.0,
     "url": "https://japanelectronics.com.pk/products/black-decker-food-processor-fx-822",
     "available": false
   },
@@ -8449,7 +8455,7 @@
   },
   {
     "name": "Black & Decker Blender + Grinder BX440-B5",
-    "price": 20000.0,
+    "price": 18000.0,
     "url": "https://japanelectronics.com.pk/products/black-decker-blender-grinder-bx440-b5",
     "available": false
   },
@@ -8575,7 +8581,7 @@
   },
   {
     "name": "Haier W.M (HWM 120AS Moonlight Grey) Twin Tub",
-    "price": 47000.0,
+    "price": 50000.0,
     "url": "https://japanelectronics.com.pk/products/haier-w-m-hwm-120as-moonlight-grey-twin-tub",
     "available": false
   },
@@ -8611,7 +8617,7 @@
   },
   {
     "name": "Nasgas Built In MWO (NG-E90E)",
-    "price": 85000.0,
+    "price": 64900.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-built-in-mwo-ng-e90e",
     "available": true
   },
@@ -8671,7 +8677,7 @@
   },
   {
     "name": "ANEX Food Processor (AG-1141)",
-    "price": 18730.0,
+    "price": 21300.0,
     "url": "https://japanelectronics.com.pk/products/anex-food-processor-ag-1141",
     "available": true
   },
@@ -8743,13 +8749,13 @@
   },
   {
     "name": "Westpoint Microwave Oven (WF-851 DG Silver) Grill",
-    "price": 36900.0,
+    "price": 39500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-microwave-oven-wf-851-dg-silver-grill",
     "available": false
   },
   {
     "name": "Westpoint Microwave Oven (WF-832 DG Black",
-    "price": 34900.0,
+    "price": 36800.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-microwave-oven-wf-832-dg-black",
     "available": true
   },
@@ -8773,7 +8779,7 @@
   },
   {
     "name": "Westpoint Juicer Blender Grinder (WF-7501)",
-    "price": 10900.0,
+    "price": 13900.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-juicer-blender-grinder-wf-7501",
     "available": false
   },
@@ -8797,7 +8803,7 @@
   },
   {
     "name": "Westpoint Hand Mixer (WF-9801)",
-    "price": 6900.0,
+    "price": 9500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-hand-mixer-wf-9801",
     "available": false
   },
@@ -8805,7 +8811,7 @@
     "name": "Westpoint Hand Blender WF-9916",
     "price": 12100.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-hand-blender-wf-9916",
-    "available": true
+    "available": false
   },
   {
     "name": "Westpoint Hand Blender WF-9915",
@@ -8857,7 +8863,7 @@
   },
   {
     "name": "Westpoint Food Processor WF-498",
-    "price": 15900.0,
+    "price": 16900.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-food-processor-wf-498",
     "available": false
   },
@@ -8881,7 +8887,7 @@
   },
   {
     "name": "Westpoint Electric Oven WF-4711",
-    "price": 35400.0,
+    "price": 32500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-electric-oven-wf-4711",
     "available": false
   },
@@ -8911,7 +8917,7 @@
   },
   {
     "name": "Westpoint Citrus Juicer WF-547",
-    "price": 7500.0,
+    "price": 9000.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-citrus-juicer-wf-547",
     "available": false
   },
@@ -8923,13 +8929,13 @@
   },
   {
     "name": "Westpoint Chopper WF-1097",
-    "price": 10900.0,
+    "price": 13100.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-chopper-wf-1097",
-    "available": false
+    "available": true
   },
   {
     "name": "Westpoint Blender Kitchen Chef WF-443",
-    "price": 12800.0,
+    "price": 14900.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-blender-kitchen-chef-wf-443",
     "available": false
   },
@@ -9031,7 +9037,7 @@
   },
   {
     "name": "LG Refrigerator Side By Side GC-X29FFLRB",
-    "price": 650000.0,
+    "price": 633000.0,
     "url": "https://japanelectronics.com.pk/products/lg-refrigerator-side-by-side-gc-x29fflrb",
     "available": false
   },
@@ -9253,7 +9259,7 @@
   },
   {
     "name": "Orient Water Dispenser (Velvet 3 Silk Black)",
-    "price": 36999.0,
+    "price": 38900.0,
     "url": "https://japanelectronics.com.pk/products/orient-water-dispenser-velvet-3-silk-black",
     "available": false
   },
@@ -9331,7 +9337,7 @@
   },
   {
     "name": "Panasonic Blender MX-GX-1021W",
-    "price": 14900.0,
+    "price": 16500.0,
     "url": "https://japanelectronics.com.pk/products/panasonic-blender-mx-gx-1021w",
     "available": false
   },
@@ -9367,19 +9373,19 @@
   },
   {
     "name": "Braun Hand Blender MQ-100",
-    "price": 9900.0,
+    "price": 12000.0,
     "url": "https://japanelectronics.com.pk/products/braun-hand-blender-mq-100",
     "available": true
   },
   {
     "name": "Braun Hand Blender MQ-10.001P",
-    "price": 10500.0,
+    "price": 12500.0,
     "url": "https://japanelectronics.com.pk/products/braun-hand-blender-mq-10-001p",
     "available": true
   },
   {
     "name": "Braun Food Processor FB-3132",
-    "price": 27900.0,
+    "price": 29500.0,
     "url": "https://japanelectronics.com.pk/products/braun-food-processor-fb-3132",
     "available": false
   },
@@ -9421,7 +9427,7 @@
   },
   {
     "name": "Anex Air Fryer (AG-2017)",
-    "price": 29500.0,
+    "price": 31000.0,
     "url": "https://japanelectronics.com.pk/products/anex-air-fryer-ag-2017",
     "available": false
   },
@@ -9535,7 +9541,7 @@
   },
   {
     "name": "Haier FAWM (HW 105-BD14376PGU1)",
-    "price": 195000.0,
+    "price": 210000.0,
     "url": "https://japanelectronics.com.pk/products/haier-fawm-hw-105-bd14376pgu1",
     "available": false
   },
@@ -9571,7 +9577,7 @@
   },
   {
     "name": "Haier TAWM (HWM 100-1678ES8)",
-    "price": 67400.0,
+    "price": 87500.0,
     "url": "https://japanelectronics.com.pk/products/haier-tawm-hwm-100-1678es8",
     "available": false
   },
@@ -9643,7 +9649,7 @@
   },
   {
     "name": "Haier Ref HRF-438 EPC (Chocolate Glass Door)",
-    "price": 99999.0,
+    "price": 96900.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-438-epc-chocolate-glass-door",
     "available": false
   },
@@ -9667,13 +9673,13 @@
   },
   {
     "name": "Dawlance REF 9178 LF Avante Diamond Red (GD)",
-    "price": 97500.0,
+    "price": 87000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-avante-diamond-red-gd",
     "available": true
   },
   {
     "name": "Dawlance REF 9178 LF Avante Diamond Purple (GD)",
-    "price": 97500.0,
+    "price": 85000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-avante-diamond-purple-gd",
     "available": true
   },
@@ -10003,7 +10009,7 @@
   },
   {
     "name": "PEL Ref (PRINVOGD-2550 Purple Blaze) Ultra Inverter Curved",
-    "price": 101900.0,
+    "price": 84900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvogd-2550-purple-blaze-ultra-inverter-curved",
     "available": false
   },
@@ -10291,7 +10297,7 @@
   },
   {
     "name": "PEL Ref (PRINVOGD-6460 Red Blaze) Ultra Inverter Curved",
-    "price": 110900.0,
+    "price": 99900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvogd-6460-red-blaze-ultra-inverter-curved",
     "available": false
   },
@@ -10315,7 +10321,7 @@
   },
   {
     "name": "PEL Ref (PRINVOGD-2550 Red Blaze) Ultra Inverter Curved",
-    "price": 101900.0,
+    "price": 84900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvogd-2550-red-blaze-ultra-inverter-curved",
     "available": false
   },
@@ -10531,7 +10537,7 @@
   },
   {
     "name": "Canon Kitchen Hob (HB-CA-2421 M/W)",
-    "price": 24200.0,
+    "price": 21900.0,
     "url": "https://japanelectronics.com.pk/products/canon-kitchen-hob-hb-ca-2421-m-w",
     "available": false
   },
@@ -10573,7 +10579,7 @@
   },
   {
     "name": "Homage Microwave Oven HDSO-2018W",
-    "price": 18200.0,
+    "price": 19500.0,
     "url": "https://japanelectronics.com.pk/products/homage-microwave-oven-hdso-2018w",
     "available": false
   },
@@ -10699,7 +10705,7 @@
   },
   {
     "name": "Orient A.W.M Twister 1350 (Metallic Silver)",
-    "price": 89900.0,
+    "price": 85500.0,
     "url": "https://japanelectronics.com.pk/products/orient-a-w-m-twister-1350-metallic-silver",
     "available": false
   },
@@ -10771,13 +10777,13 @@
   },
   {
     "name": "Haier Kitchen Hood HCH9501S",
-    "price": 61000.0,
+    "price": 43900.0,
     "url": "https://japanelectronics.com.pk/products/haier-kitchen-hood-hch9501s",
     "available": false
   },
   {
     "name": "WestPoint Food Processor WF-8817",
-    "price": 30900.0,
+    "price": 32500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-food-processor-wf-8817",
     "available": true
   },
@@ -10831,19 +10837,19 @@
   },
   {
     "name": "Philips Food Processor HR-7776",
-    "price": 56900.0,
+    "price": 57000.0,
     "url": "https://japanelectronics.com.pk/products/philips-food-processor-hr-7776",
     "available": true
   },
   {
     "name": "Philips Dry Iron GC-120",
-    "price": 6000.0,
+    "price": 7500.0,
     "url": "https://japanelectronics.com.pk/products/philips-dry-iron-gc-120",
     "available": false
   },
   {
     "name": "Kenwood Garment Steamer GSP-65 Pink",
-    "price": 18900.0,
+    "price": 20900.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-garment-steamer-gsp-65-pink",
     "available": false
   },
@@ -10855,7 +10861,7 @@
   },
   {
     "name": "Panasonic Electric Kettle NC-K101",
-    "price": 14500.0,
+    "price": 15500.0,
     "url": "https://japanelectronics.com.pk/products/panasonic-electric-kettle-nc-k101",
     "available": false
   },
@@ -10867,7 +10873,7 @@
   },
   {
     "name": "Dawlance Sandwich Maker DWSM-2971 B",
-    "price": 10100.0,
+    "price": 9900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-sandwich-maker-dwsm-2971-b",
     "available": true
   },
@@ -10885,7 +10891,7 @@
   },
   {
     "name": "Dawlance Electric Kettle DWEK-4215 G",
-    "price": 8600.0,
+    "price": 9500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-electric-kettle-dwek-4215-g",
     "available": true
   },
@@ -10999,7 +11005,7 @@
   },
   {
     "name": "Orient Microwave Oven Muffin 30D Grill Black",
-    "price": 36999.0,
+    "price": 37900.0,
     "url": "https://japanelectronics.com.pk/products/orient-microwave-oven-muffin-30d-grill-black",
     "available": false
   },
@@ -11047,7 +11053,7 @@
   },
   {
     "name": "Boss Room Cooler ECM-IB-6500 Green",
-    "price": 25500.0,
+    "price": 28500.0,
     "url": "https://japanelectronics.com.pk/products/boss-room-cooler-ecm-ib-6500-green",
     "available": false
   },
@@ -11059,13 +11065,13 @@
   },
   {
     "name": "Cherry Room Air Cooler CR-5100 AC",
-    "price": 26500.0,
+    "price": 26900.0,
     "url": "https://japanelectronics.com.pk/products/cherry-room-air-cooler-cr-5100-ac",
     "available": false
   },
   {
     "name": "Royal Room Cooler RAC-5700 (White Grey)",
-    "price": 34400.0,
+    "price": 31500.0,
     "url": "https://japanelectronics.com.pk/products/royal-room-cooler-rac-5700-white-grey",
     "available": true
   },
@@ -11083,7 +11089,7 @@
   },
   {
     "name": "Royal Room Cooler RAC-4700 DC",
-    "price": 24800.0,
+    "price": 22900.0,
     "url": "https://japanelectronics.com.pk/products/royal-room-cooler-rac-4700-dc",
     "available": true
   },
@@ -11113,13 +11119,13 @@
   },
   {
     "name": "Haier Kitchen Hob HCC-931DGG",
-    "price": 68000.0,
+    "price": 55900.0,
     "url": "https://japanelectronics.com.pk/products/haier-kitchen-hob-hcc-931dgg",
     "available": false
   },
   {
     "name": "Haier Kitchen Hob HCC-832DGG",
-    "price": 55000.0,
+    "price": 43900.0,
     "url": "https://japanelectronics.com.pk/products/haier-kitchen-hob-hcc-832dgg",
     "available": true
   },
@@ -11269,19 +11275,19 @@
   },
   {
     "name": "Haier E-Star Series Refrigerator HRF-368 EPRW",
-    "price": 99000.0,
+    "price": 87900.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-368-eprw",
     "available": false
   },
   {
     "name": "Haier E-star Series Refrigerator HRF-398 EPBW",
-    "price": 103000.0,
+    "price": 91500.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-398-epbw",
     "available": false
   },
   {
     "name": "Haier Refrigerator HRF-438 EPBW Black",
-    "price": 99999.0,
+    "price": 96900.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-438-epbw",
     "available": false
   },
@@ -11341,7 +11347,7 @@
   },
   {
     "name": "ANEX Vacuum Cleaner 2097 1600 Watts",
-    "price": 25050.0,
+    "price": 26000.0,
     "url": "https://japanelectronics.com.pk/products/anex-vacuum-cleaner-2097-1600-watts",
     "available": false
   },
@@ -11359,7 +11365,7 @@
   },
   {
     "name": "Panasonic Vacuum Cleaner MC-YL620",
-    "price": 36800.0,
+    "price": 38900.0,
     "url": "https://japanelectronics.com.pk/products/panasonic-vacuum-cleaner-mc-yl620",
     "available": false
   },
@@ -11395,7 +11401,7 @@
   },
   {
     "name": "Haier Built in Oven HWO60S4MGX1",
-    "price": 101000.0,
+    "price": 78900.0,
     "url": "https://japanelectronics.com.pk/products/haier-built-in-oven-hwo60s4mgx1",
     "available": false
   },
@@ -11415,7 +11421,7 @@
     "name": "Haier Built in Microwave HMN-25NG23",
     "price": 63000.0,
     "url": "https://japanelectronics.com.pk/products/haier-built-in-microwave-hmn-25ng23",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Microwave Oven DW-MD4 Black (20 L)",
@@ -11449,7 +11455,7 @@
   },
   {
     "name": "Kenwood Steam Iron STP-01",
-    "price": 6500.0,
+    "price": 9000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-steam-iron-stp-01",
     "available": true
   },
@@ -11533,7 +11539,7 @@
   },
   {
     "name": "Haier E-Star Double Door Refrigerator HRF-398 EPRW",
-    "price": 103000.0,
+    "price": 91500.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-398-eprw",
     "available": false
   },
@@ -11557,7 +11563,7 @@
   },
   {
     "name": "Homage Microwave Oven HDSO-620SB",
-    "price": 43800.0,
+    "price": 43900.0,
     "url": "https://japanelectronics.com.pk/products/homage-microwave-oven-hdso-620sb",
     "available": false
   },
@@ -11575,13 +11581,13 @@
   },
   {
     "name": "Nasgas Electric Heater DG-NAS 1200",
-    "price": 8500.0,
+    "price": 11900.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-electric-heater-dg-nas-1200",
     "available": true
   },
   {
     "name": "Haier Built In Oven HWO60S7EX1 60cm",
-    "price": 115000.0,
+    "price": 91900.0,
     "url": "https://japanelectronics.com.pk/products/haier-built-in-oven-hwo60s7ex1-60cm",
     "available": false
   },
@@ -11703,7 +11709,7 @@
     "name": "Dawlance Refrigerator 9178 LF Avante + Midnight Green (GD INV)",
     "price": 104000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-avante-midnight-green-gd-inv",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Refrigerator 9173 WB Chrome Pearl Copper",
@@ -11719,7 +11725,7 @@
   },
   {
     "name": "Haier Refrigerator HRF-438 EPRW Red E-Star Series",
-    "price": 99999.0,
+    "price": 96900.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-438-eprw",
     "available": true
   },
@@ -11755,7 +11761,7 @@
   },
   {
     "name": "Haier Washing Machine HTW-110-186",
-    "price": 40600.0,
+    "price": 39700.0,
     "url": "https://japanelectronics.com.pk/products/haier-washing-machine-htw-110-186",
     "available": false
   },
@@ -11767,7 +11773,7 @@
   },
   {
     "name": "Philips Steam Iron GC-1740",
-    "price": 11999.0,
+    "price": 12600.0,
     "url": "https://japanelectronics.com.pk/products/philips-steam-iron-gc-1740",
     "available": false
   },
@@ -11779,7 +11785,7 @@
   },
   {
     "name": "Haier A.W.M HWM95-1678ES8",
-    "price": 79400.0,
+    "price": 78200.0,
     "url": "https://japanelectronics.com.pk/products/haier-a-w-m-hwm95-1678es8",
     "available": false
   },
@@ -11797,7 +11803,7 @@
   },
   {
     "name": "Beetro Kitchen Hob 22(Mas-522) 5 BRN Glass (Sabaf)",
-    "price": 54300.0,
+    "price": 37900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hob-22mas-522-5-brn-glass-sabaf",
     "available": true
   },
@@ -11823,7 +11829,7 @@
     "name": "Beetro Gas Geyser 35 Gallon (FG-35 9/10 Gauge) Auto Ignition",
     "price": 74600.0,
     "url": "https://japanelectronics.com.pk/products/beetro-gas-geyser-35-gallon-fg-35-9-10-gauge-auto-ignition",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Gas Geyser 35 Gallon (FG-35 16/12 Gauge) Auto Ignition",
@@ -11923,7 +11929,7 @@
   },
   {
     "name": "Beetro Kitchen Hood (CH-2903 Ths) 29\" Touch + Hand Sensor",
-    "price": 40000.0,
+    "price": 29900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-ch-2903-ths-29-touch-hand-sensor",
     "available": false
   },
@@ -12049,7 +12055,7 @@
   },
   {
     "name": "Beetro Hot Plate (MAS-302) 2 BRN Glass",
-    "price": 50000.0,
+    "price": 38000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-hot-plate-mas-302-2-brn-glass",
     "available": true
   },
@@ -12187,7 +12193,7 @@
   },
   {
     "name": "LG A.W.M F4R5VYGSL",
-    "price": 230000.0,
+    "price": 178000.0,
     "url": "https://japanelectronics.com.pk/products/lg-a-w-m-f4r5vygsl",
     "available": true
   },
@@ -12217,7 +12223,7 @@
   },
   {
     "name": "Canon Water Dispenser CA-103",
-    "price": 33000.0,
+    "price": 35900.0,
     "url": "https://japanelectronics.com.pk/products/canon-water-dispenser-ca-103",
     "available": false
   },
@@ -12229,7 +12235,7 @@
   },
   {
     "name": "Nasgas Water Dispencer NWD-190 Maroon",
-    "price": 34500.0,
+    "price": 33900.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-water-dispencer-nwd-190-maroon",
     "available": false
   },
@@ -12277,7 +12283,7 @@
   },
   {
     "name": "Westpoint Sun Heater WF-5307",
-    "price": 14800.0,
+    "price": 15500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-sun-heater-wf-5307",
     "available": false
   },
@@ -12367,13 +12373,13 @@
   },
   {
     "name": "ANEX Hand Blender 128",
-    "price": 8290.0,
+    "price": 10500.0,
     "url": "https://japanelectronics.com.pk/products/anex-hand-blender-128",
     "available": false
   },
   {
     "name": "Anex Electric Kettle 4057",
-    "price": 6500.0,
+    "price": 9500.0,
     "url": "https://japanelectronics.com.pk/products/anex-electric-kettle-4057",
     "available": false
   },
@@ -12421,7 +12427,7 @@
   },
   {
     "name": "Dawlance Gas Hob (DHG 390 BN A Series) 3 BRN Glass",
-    "price": 59400.0,
+    "price": 58900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-gas-hob-dhg-390-bn-a-series-3-brn-glass",
     "available": true
   },
@@ -12439,7 +12445,7 @@
   },
   {
     "name": "LG Automatic Washing Machine F0L9DGP2S",
-    "price": 382000.0,
+    "price": 312900.0,
     "url": "https://japanelectronics.com.pk/products/lg-automatic-washing-machine-f0l9dgp2s",
     "available": true
   },
@@ -12511,7 +12517,7 @@
   },
   {
     "name": "Dawlance Automatic Washing Machine DWF-8120 GR",
-    "price": 144900.0,
+    "price": 144600.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-automatic-washing-machine-dwf-8120-gr",
     "available": false
   },
@@ -12595,13 +12601,13 @@
   },
   {
     "name": "Canon Room Air Cooler CA-6500 (Green)",
-    "price": 33800.0,
+    "price": 32900.0,
     "url": "https://japanelectronics.com.pk/products/canon-room-air-cooler-ca-6500-green",
     "available": true
   },
   {
     "name": "Canon Room Air Cooler CA-6500 (Grey)",
-    "price": 33800.0,
+    "price": 32900.0,
     "url": "https://japanelectronics.com.pk/products/canon-room-air-cooler-ca-6500-grey",
     "available": true
   },
@@ -12643,7 +12649,7 @@
   },
   {
     "name": "NASGAS Hob Three Burner DG-GN3 Glass Top",
-    "price": 20750.0,
+    "price": 21900.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-hob-three-burner-dg-gn3-glass-top",
     "available": false
   },
@@ -12673,7 +12679,7 @@
   },
   {
     "name": "Dawlance Kitchen Hood DCT 9030 S",
-    "price": 41300.0,
+    "price": 43900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-kitchen-hood-dct-9030-s",
     "available": false
   },
@@ -12751,7 +12757,7 @@
   },
   {
     "name": "ANEX Air Fryer AG-2020 Black 1700W",
-    "price": 26000.0,
+    "price": 28500.0,
     "url": "https://japanelectronics.com.pk/products/anex-air-fryer-ag-2020",
     "available": false
   },
@@ -12865,7 +12871,7 @@
   },
   {
     "name": "Dawlance Fully Automatic Washing Machine DWF 8200 X Inverter",
-    "price": 148900.0,
+    "price": 147400.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-fully-automatic-washing-machine-dwf-8200-x-inverter",
     "available": false
   },
@@ -12919,7 +12925,7 @@
   },
   {
     "name": "ANEX Big Chopper With Blender 3045",
-    "price": 16400.0,
+    "price": 19500.0,
     "url": "https://japanelectronics.com.pk/products/anex-big-chopper-with-blender-3045",
     "available": true
   },
@@ -12943,7 +12949,7 @@
   },
   {
     "name": "Dawlance Gas Hob DHG 380 BN A Series",
-    "price": 51400.0,
+    "price": 53900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-gas-hob-dhg-380-bn-a-series",
     "available": true
   },

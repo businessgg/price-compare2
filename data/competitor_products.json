@@ -57,7 +57,7 @@
     "name": "Orient LED 55 Inch Nexus 55s (QLED) Silver",
     "price": 115900.0,
     "url": "https://japanelectronics.com.pk/products/orient-led-55-inch-nexus-55s-qled-silver",
-    "available": false
+    "available": true
   },
   {
     "name": "test",
@@ -3273,7 +3273,7 @@
     "name": "PEL V.FREEZER (PVF-6D BRUSHED METALLIC GREY)",
     "price": 81900.0,
     "url": "https://japanelectronics.com.pk/products/pel-v-freezer-pvf-6d-brushed-metallic-grey",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL V.FREEZER (PVF-7D BRUSHED METALLIC GREY)",
@@ -4311,7 +4311,7 @@
     "name": "Waves Deep Freezer WINDFT-315 Inverter",
     "price": 105300.0,
     "url": "https://japanelectronics.com.pk/products/waves-deep-freezer-windft-315-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "Waves Deep Freezer WDF-315/2160 Cool Bank",
@@ -5139,7 +5139,7 @@
     "name": "Hisense Split AC Inverter 1.5 Ton 18TV60HC T3",
     "price": 145000.0,
     "url": "https://japanelectronics.com.pk/products/hisense-split-ac-inverter-1-5-ton-18tv60hc-60",
-    "available": true
+    "available": false
   },
   {
     "name": "TCL LED 85\" 85P79L (Q LED)",
@@ -6225,7 +6225,7 @@
     "name": "Haier Ceiling Cassette Inverter 2.0 Ton HBU-24HE/DC",
     "price": 440000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ceiling-cassette-inverter-2-0-ton-hbu-24he-dc",
-    "available": true
+    "available": false
   },
   {
     "name": "WESTPOINT ELECTRIC OVEN (WF-7500)",
@@ -6279,7 +6279,7 @@
     "name": "ANEX Chopper & Blender (AG-3146)",
     "price": 21000.0,
     "url": "https://japanelectronics.com.pk/products/anex-chopper-blender-ag-3146",
-    "available": true
+    "available": false
   },
   {
     "name": "Waves Deep Freezer WDFT-315/2160 Triplet Series",
@@ -6325,7 +6325,7 @@
   },
   {
     "name": "TCL FAWM (P608FLG)",
-    "price": 147200.0,
+    "price": 114900.0,
     "url": "https://japanelectronics.com.pk/products/tcl-fawm-p608flg",
     "available": true
   },
@@ -6885,7 +6885,7 @@
     "name": "Canon Fast Electric Geyser (FEWH-100-LY)",
     "price": 54400.0,
     "url": "https://japanelectronics.com.pk/products/canon-fast-electric-geyser-fewh-100-ly",
-    "available": true
+    "available": false
   },
   {
     "name": "Nasgas Semi Instant Electric Geyser SEM-300 Plus",
@@ -8049,7 +8049,7 @@
     "name": "Hisense LED 75\" 75Q6N",
     "price": 272900.0,
     "url": "https://japanelectronics.com.pk/products/hisense-led-75-75q6n",
-    "available": true
+    "available": false
   },
   {
     "name": "Hisense LED 65\" 65Q6N",
@@ -8491,7 +8491,7 @@
   },
   {
     "name": "LG Dish Washer (DFC513FV Silver)",
-    "price": 199000.0,
+    "price": 189900.0,
     "url": "https://japanelectronics.com.pk/products/lg-dish-washer-dfc513fv-silver",
     "available": true
   },
@@ -9615,7 +9615,7 @@
     "name": "Dawlance REF 91999 Graze + Gem Black (GD INV)",
     "price": 125000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-91999-graze-gem-black-gd-inv",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance REF 91999 Avante Diamond Red (GD)",
@@ -10561,7 +10561,7 @@
   },
   {
     "name": "Royal Air Purifier RAP-5000",
-    "price": 25900.0,
+    "price": 27900.0,
     "url": "https://japanelectronics.com.pk/products/royal-air-purifier-rap-5000",
     "available": true
   },
@@ -10753,7 +10753,7 @@
   },
   {
     "name": "WestPoint Induction Cooker WF-142",
-    "price": 14500.0,
+    "price": 16499.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-induction-cooker-wf-142",
     "available": true
   },
@@ -11505,7 +11505,7 @@
     "name": "LG Dish Washer DFB-425FP",
     "price": 239900.0,
     "url": "https://japanelectronics.com.pk/products/lg-dish-washer-dfb-425fp",
-    "available": false
+    "available": true
   },
   {
     "name": "Kenwood Split AC Inverter 1.5 Ton KEC-1867S",
@@ -11829,7 +11829,7 @@
     "name": "Beetro Gas Geyser 35 Gallon (FG-35 9/10 Gauge) Auto Ignition",
     "price": 74600.0,
     "url": "https://japanelectronics.com.pk/products/beetro-gas-geyser-35-gallon-fg-35-9-10-gauge-auto-ignition",
-    "available": false
+    "available": true
   },
   {
     "name": "Beetro Gas Geyser 35 Gallon (FG-35 16/12 Gauge) Auto Ignition",
@@ -12183,7 +12183,7 @@
     "name": "Haier Floor Standing AC Inverter 2.0 Ton HPU-24HE/WSDC (X-IK)",
     "price": 264000.0,
     "url": "https://japanelectronics.com.pk/products/haier-floor-standing-ac-inverter-2-0-ton-hpu-24he-wsdc-x-ik",
-    "available": true
+    "available": false
   },
   {
     "name": "Gree AC Floor Standing Inverter 2.0 Ton GF-24ISH AA+",
@@ -12445,7 +12445,7 @@
   },
   {
     "name": "LG Automatic Washing Machine F0L9DGP2S",
-    "price": 312900.0,
+    "price": 382000.0,
     "url": "https://japanelectronics.com.pk/products/lg-automatic-washing-machine-f0l9dgp2s",
     "available": true
   },

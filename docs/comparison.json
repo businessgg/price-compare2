@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T00:12:46.745578+00:00",
+  "last_updated": "2026-12-08T11:30:10.525624+00:00",
   "my_store_name": "Bismillah Electronics",
   "competitor_name": "Japan Electronics",
   "total_my_products": 1485,
@@ -1086,7 +1086,7 @@
     },
     {
       "product_name": "Tcl LED 65\" 65P8L",
-      "my_price": 269900.0,
+      "my_price": 246000.0,
       "my_available": true,
       "my_url": "https://bismillahelectronics.pk/products/tcl-led-65-65p8l",
       "competitor_name": "TCL LED 65\" 65P8K (Q LED)",
@@ -1095,7 +1095,7 @@
       "competitor_url": "https://japanelectronics.com.pk/products/tcl-led-65-65p8k-q-led",
       "match_confidence": 71.4,
       "status": "matched",
-      "price_diff": 44900.0,
+      "price_diff": 21000.0,
       "cheaper": "competitor"
     },
     {
@@ -1114,7 +1114,7 @@
     },
     {
       "product_name": "Tcl LED 85\" 85C6K",
-      "my_price": 708900.0,
+      "my_price": 647500.0,
       "my_available": true,
       "my_url": "https://bismillahelectronics.pk/products/tcl-led-85-85c6k",
       "competitor_name": "TCL LED 85\" 85C7K",
@@ -1123,7 +1123,7 @@
       "competitor_url": "https://japanelectronics.com.pk/products/tcl-led-85-85c7k",
       "match_confidence": 82.4,
       "status": "matched",
-      "price_diff": -146000.0,
+      "price_diff": -207400.0,
       "cheaper": "us"
     },
     {

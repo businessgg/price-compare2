@@ -855,7 +855,7 @@
     "name": "PEL Ref (PRGD-6470 Purple Blaze)",
     "price": 99900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-6470-purple-blaze",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL Ref (PRINVOGDDT-6370 CGD Silver Strip Black)Digitron Ultra Inverter",
@@ -1755,7 +1755,7 @@
     "name": "PHILIPS ONE BLADE HAIR TRIMMER (QP2824/10)",
     "price": 12000.0,
     "url": "https://japanelectronics.com.pk/products/philips-one-blade-hair-trimmer-qp2824-10",
-    "available": true
+    "available": false
   },
   {
     "name": "PHILIPS ONE BLADE HAIR TRIMMER (QP1424/10)",
@@ -2691,7 +2691,7 @@
     "name": "VGR Hair Trimmer (V-075)",
     "price": 4000.0,
     "url": "https://japanelectronics.com.pk/products/vgr-hair-trimmer-v-075",
-    "available": false
+    "available": true
   },
   {
     "name": "PHILIPS HAIR TRIMMER (MG-7715/13)",
@@ -4449,7 +4449,7 @@
     "name": "Dawlance Vertical Freezer 1035WB GD Avante+ Emerald Green",
     "price": 100000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-vertical-freezer-1035wb-gd-avante-emerald-green",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Deep Freezer DF-300P (Inverter)",
@@ -6595,7 +6595,7 @@
   },
   {
     "name": "Dawlance TAWM (DWT-11467 ES)",
-    "price": 65000.0,
+    "price": 64000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-tawm-dwt-11467-es",
     "available": false
   },
@@ -6607,7 +6607,7 @@
   },
   {
     "name": "Dawlance TAWM (DWT-255 White)",
-    "price": 58300.0,
+    "price": 55900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-tawm-dwt-255-white",
     "available": false
   },
@@ -9487,13 +9487,13 @@
   },
   {
     "name": "Dawlance TAWM (DWT-9540)",
-    "price": 60000.0,
+    "price": 59000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-tawm-dwt-9540",
     "available": true
   },
   {
     "name": "Dawlance TAWM (DWT-9560 Mystic Grey)",
-    "price": 67000.0,
+    "price": 66500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-tawm-dwt-9560-mystic-grey",
     "available": true
   },
@@ -9517,7 +9517,7 @@
   },
   {
     "name": "Dawlance W.M (DW-6580 W FL)",
-    "price": 35500.0,
+    "price": 35000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-6580-w-fl",
     "available": false
   },
@@ -9529,7 +9529,7 @@
   },
   {
     "name": "Dawlance W.M (DW-7200 WB FL)",
-    "price": 24000.0,
+    "price": 23500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-7200-wb-fl",
     "available": true
   },
@@ -11335,7 +11335,7 @@
   },
   {
     "name": "Dawlance Fully Automatic Washing Machine DWT 270 C LVS+",
-    "price": 82000.0,
+    "price": 81500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-fully-automatic-washing-machine-dwt-270-c-lvs",
     "available": true
   },
@@ -11439,7 +11439,7 @@
     "name": "Super Asia Washing Machine SA-210 Quick Wash",
     "price": 15000.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-washing-machine-sa-210-quick-wash",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Dish Washer DDW-868 CTB",
@@ -11505,7 +11505,7 @@
     "name": "LG Dish Washer DFB-425FP",
     "price": 239900.0,
     "url": "https://japanelectronics.com.pk/products/lg-dish-washer-dfb-425fp",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Split AC Inverter 1.5 Ton KEC-1867S",
@@ -11593,7 +11593,7 @@
   },
   {
     "name": "Dawlance Fully Automatic Washing Machine DWT 270 S LVS+",
-    "price": 82000.0,
+    "price": 81500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-fully-automatic-washing-machine-dwt-270-s-lvs",
     "available": true
   },
@@ -12099,7 +12099,7 @@
     "name": "Haier Refrigerator HR-66B SD (Black) - Single Door Fridge",
     "price": 32300.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hr-66b-sd-black",
-    "available": true
+    "available": false
   },
   {
     "name": "Royal Washing Machine RWM-1010",
@@ -12517,7 +12517,7 @@
   },
   {
     "name": "Dawlance Automatic Washing Machine DWF-8120 GR",
-    "price": 144600.0,
+    "price": 144900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-automatic-washing-machine-dwf-8120-gr",
     "available": false
   },
@@ -12687,7 +12687,7 @@
     "name": "Dawlance Hair Straightener (DWHS-7033)",
     "price": 8900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-hair-straightener-dwhs-7033",
-    "available": true
+    "available": false
   },
   {
     "name": "ANEX Chopper & Misc. AG-3140",
@@ -12735,7 +12735,7 @@
     "name": "Haier E-Star Top Mount Refrigerator HRF-246 EBS Silver",
     "price": 62500.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-246-ebs-silver",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Refrigerator HRF-276 EBS Silver",

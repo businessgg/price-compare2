@@ -255,7 +255,7 @@
     "name": "IFFALCON LED 40\" 40S55A (QLED)",
     "price": 63500.0,
     "url": "https://japanelectronics.com.pk/products/iffalcon-led-40-40s55a-qled",
-    "available": true
+    "available": false
   },
   {
     "name": "IFFALCON LED 32\" 32S55A (QLED)",
@@ -471,7 +471,7 @@
     "name": "ORIENT WATER DISPENSER (VELVET 3 SILK GREEN)",
     "price": 36999.0,
     "url": "https://japanelectronics.com.pk/products/orient-water-dispenser-velvet-3-silk-green",
-    "available": true
+    "available": false
   },
   {
     "name": "ORIENT WATER DISPENSER (VELVET 3 SILK RED)",
@@ -789,7 +789,7 @@
     "name": "PEL REF (PRGD-2350 RED BLAZE)",
     "price": 83900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-2350-red-blaze",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL REF (PRCGD-6460 RED BLAZE) CURVED GLASS",
@@ -1011,7 +1011,7 @@
     "name": "PEL REF (PRGD-2550 RED BLAZE)",
     "price": 80399.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-2550-red-blaze",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL REF (PRGD-21860 RED BLAZE)",
@@ -1695,7 +1695,7 @@
     "name": "LG DISH WASHER DFC435FP",
     "price": 239900.0,
     "url": "https://japanelectronics.com.pk/products/lg-dish-washer-dfc435fp",
-    "available": true
+    "available": false
   },
   {
     "name": "DAWLANCE DISH WASHER DDW-1471 I (INV)",
@@ -1921,7 +1921,7 @@
   },
   {
     "name": "Samsung LED 65Q8F Q-LED",
-    "price": 370000.0,
+    "price": 369999.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-65q8f-q-led",
     "available": false
   },
@@ -1977,7 +1977,7 @@
     "name": "HISENSE LED 85\" 85Q6N (Q LED)",
     "price": 399900.0,
     "url": "https://japanelectronics.com.pk/products/hisense-led-85-85q6n-q-led",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier LED 65\" 65S80GUX (Q LED)",
@@ -2043,7 +2043,7 @@
     "name": "Kenwood Split AC Inverter 1.0 Ton KGP-12C03S T3 (Glory Plus)",
     "price": 98999.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-0-ton-kgp-12c03s-t3-glory-plus",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Split AC Inverter 1.0 Ton KGP-12C01S T3 (Glory Pro)",
@@ -2053,13 +2053,13 @@
   },
   {
     "name": "Kenwood Split AC Inverter 1.0 Ton KLU-12B03S T3 (Luxury Ultra)",
-    "price": 130000.0,
+    "price": 125000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-0-ton-klu-12b03s-t3-luxury-ultra",
     "available": false
   },
   {
     "name": "Kenwood Split AC Inverter 1.0 Ton KLP-12B02S T3 (Luxury Pro)",
-    "price": 130000.0,
+    "price": 125000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-0-ton-klp-12b02s-t3-luxury-pro",
     "available": false
   },
@@ -2083,7 +2083,7 @@
   },
   {
     "name": "Dawlance Floor Standing Inverter 2.0 Ton Glacier Pro 45 T3 (Round Shape)",
-    "price": 234000.0,
+    "price": 232000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-floor-standing-inverter-2-0-ton-glacier-pro-45-t3-round-shape",
     "available": false
   },
@@ -2691,7 +2691,7 @@
     "name": "VGR Hair Trimmer (V-075)",
     "price": 4000.0,
     "url": "https://japanelectronics.com.pk/products/vgr-hair-trimmer-v-075",
-    "available": true
+    "available": false
   },
   {
     "name": "PHILIPS HAIR TRIMMER (MG-7715/13)",
@@ -3025,7 +3025,7 @@
   },
   {
     "name": "Dawlance Floor Standing Inverter 2.0 Ton Glamour 45",
-    "price": 232900.0,
+    "price": 230500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-floor-standing-inverter-2-0-ton-glamour-46",
     "available": false
   },
@@ -3111,13 +3111,13 @@
     "name": "Haier Air Fryer (HAF-50DB Digital)",
     "price": 21500.0,
     "url": "https://japanelectronics.com.pk/products/haier-air-fryer-haf-50db-digital",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier Air Fryer (HAF-50MB)",
     "price": 18500.0,
     "url": "https://japanelectronics.com.pk/products/haier-air-fryer-haf-50mb",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier D.Freezer (HDF-345 IG Star Inverter Grey)",
@@ -3315,7 +3315,7 @@
     "name": "REMINGTON HAIR STRAIGHTENER S4740",
     "price": 14700.0,
     "url": "https://japanelectronics.com.pk/products/remington-hair-straightener-s4740",
-    "available": true
+    "available": false
   },
   {
     "name": "REMINGTON HAIR STRAIGHTENER S7970",
@@ -3441,7 +3441,7 @@
     "name": "TCL Split AC Inverter 1.0 Ton TAC-12T3 PRO-11",
     "price": 125000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-split-ac-inverter-1-0-ton-tac-12t3-pro-11",
-    "available": true
+    "available": false
   },
   {
     "name": "Panasonic Split AC Inverter 2.0 Ton UE24XKF-9",
@@ -3567,7 +3567,7 @@
     "name": "PEL Water Dispenser (P3TCWD-525 Curved Glass Door Red Blaze)",
     "price": 38500.0,
     "url": "https://japanelectronics.com.pk/products/pel-water-dispenser-p3tcwd-525-curved-glass-door-red-blaze",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL Water Dispenser (P3TCWD-525 Curved Glass Door Grey Blaze)",
@@ -3589,13 +3589,13 @@
   },
   {
     "name": "Kenwood Split AC Inverter 1.5 Ton KLU-18B03S T3 (Luxury Ultra)",
-    "price": 167000.0,
+    "price": 160000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-5-ton-klu-18b03s-t3-luxury-ultra",
     "available": false
   },
   {
     "name": "Kenwood Split AC Inverter 1.5 Ton KLP-18B02S T3 (Luxury Pro)",
-    "price": 167000.0,
+    "price": 160000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-5-ton-klp-18b02s-t3-luxury-pro",
     "available": true
   },
@@ -3687,7 +3687,7 @@
     "name": "Gree Split AC Inverter 1.0 Ton 12ZITH-2W (T3)",
     "price": 153900.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-0-ton-12zith-2w-t3",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL Water Dispenser (PWD-316 Premier White/Black)",
@@ -4383,7 +4383,7 @@
     "name": "Dawlance Deep Freezer CF-91997 Signature Inverter",
     "price": 99000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-deep-freezer-cf-91997-signature-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance D.Freezer DF-500DD (Inverter White)",
@@ -5181,7 +5181,7 @@
     "name": "Gree Split AC Inverter 2.0 Ton 24PITH17W",
     "price": 249900.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-2-0-ton-24pith17w",
-    "available": true
+    "available": false
   },
   {
     "name": "Gree Split AC Inverter 1.5 Ton 18PITH17W (T3)",
@@ -5443,7 +5443,7 @@
   },
   {
     "name": "Dawlance AC 2.0 Ton Floor Standing Gallant-45 Inverter",
-    "price": 249500.0,
+    "price": 247000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ac-2-0-ton-floor-standing-gallant-45-inverter",
     "available": false
   },
@@ -5547,7 +5547,7 @@
     "name": "Dawlance Split AC Inverter 1.0 Ton Powercon X 15 (T3)",
     "price": 115000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-0-ton-powercon-x-15-t3",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Split AC Inverter 1.0 Ton Inspire Pro 15 (T3)",
@@ -5665,7 +5665,7 @@
   },
   {
     "name": "Dawlance Floor Standing Inverter 2.0 Ton Glamour + 45",
-    "price": 216100.0,
+    "price": 229500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-floor-standing-inverter-2-0-ton-glamour-45",
     "available": false
   },
@@ -5865,7 +5865,7 @@
     "name": "Dawlance Refrigerator 91999 Avante + Silky Black (GD INV) IOT WIFI",
     "price": 135000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-91999-avante-silky-black-gd-inv-iot-wifi",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Refrigerator 9193 LF Avante + Silky Black (GD INV) IOT WIFI",
@@ -7417,7 +7417,7 @@
   },
   {
     "name": "DeLonghi DEDICA Pump Espresso (EC-685 Black)",
-    "price": 42900.0,
+    "price": 39999.0,
     "url": "https://japanelectronics.com.pk/products/delonghi-dedica-pump-espresso-ec-685-black",
     "available": false
   },
@@ -7761,7 +7761,7 @@
     "name": "Homage Washing Machine HW-49102 Glass Gray Diamond",
     "price": 29800.0,
     "url": "https://japanelectronics.com.pk/products/homage-washing-machine-hw-49102-glass-gray-diamond",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier LED 43\" 43S81EUX (Q LED)",
@@ -8679,7 +8679,7 @@
     "name": "ANEX Food Processor (AG-1141)",
     "price": 21300.0,
     "url": "https://japanelectronics.com.pk/products/anex-food-processor-ag-1141",
-    "available": true
+    "available": false
   },
   {
     "name": "ANEX Dry Iron (AG-2179)",
@@ -9219,7 +9219,7 @@
     "name": "ANEX Oven Toaster (AG-3080 Digital)",
     "price": 37999.0,
     "url": "https://japanelectronics.com.pk/products/anex-oven-toaster-ag-3080-digital",
-    "available": true
+    "available": false
   },
   {
     "name": "ANEX Oven Toaster (AG-3070)",
@@ -9477,7 +9477,7 @@
     "name": "Gree Split AC Inverter 1.0 Ton GS-12PITH21B-T3",
     "price": 158900.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-0-ton-gs-12pith21b-t3",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance FAWM (DWF-8201S)",
@@ -10747,7 +10747,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna 30 (Milky White Plain)",
-    "price": 152200.0,
+    "price": 152900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-30-milky-white-plain",
     "available": false
   },
@@ -10771,7 +10771,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 2.0 Ton DAC-Chrome+ 45 (Copper Stamp)",
-    "price": 189000.0,
+    "price": 178500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-2-0-ton-dac-chrome-45-copper-stamp",
     "available": true
   },
@@ -10785,7 +10785,7 @@
     "name": "WestPoint Food Processor WF-8817",
     "price": 32500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-food-processor-wf-8817",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Floor Standing AC 4.0 Ton HPU-48E/DC",
@@ -10833,7 +10833,7 @@
     "name": "WestPoint Chopper WF-496C",
     "price": 15100.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-chopper-wf-496c",
-    "available": true
+    "available": false
   },
   {
     "name": "Philips Food Processor HR-7776",
@@ -10957,7 +10957,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna 30 (Plain Silver)",
-    "price": 120500.0,
+    "price": 150500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-30-plain-silver",
     "available": false
   },
@@ -11469,7 +11469,7 @@
     "name": "Haier A.W.M HWM 120-1678ES8",
     "price": 91500.0,
     "url": "https://japanelectronics.com.pk/products/haier-a-w-m-hwm-120-1678es8",
-    "available": true
+    "available": false
   },
   {
     "name": "Ecostar A.W.M EW-F9504DC",
@@ -12169,7 +12169,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna 30 (Textured White)",
-    "price": 121300.0,
+    "price": 152900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-30",
     "available": false
   },

@@ -675,7 +675,7 @@
     "name": "Haier FAWM (HW 90-BP12357S8)",
     "price": 145000.0,
     "url": "https://japanelectronics.com.pk/products/haier-fawm-hw-90-bp12357s8",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier FAWM (HW 100-BP12357S8)",
@@ -1251,7 +1251,7 @@
     "name": "HAIER REF HRF-276 IPRA (RED)",
     "price": 78000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-276-ipra-red",
-    "available": false
+    "available": true
   },
   {
     "name": "DAWLANCE REF 9191 ACCE CORAL RED",
@@ -3075,7 +3075,7 @@
     "name": "Haier D.Freezer (HDF-175 IG Inverter Grey)",
     "price": 59000.0,
     "url": "https://japanelectronics.com.pk/products/haier-d-freezer-hdf-175-ig-inverter-grey",
-    "available": true
+    "available": false
   },
   {
     "name": "LG LED 75\" 75QNED86ASA (4K UHD)",
@@ -3117,7 +3117,7 @@
     "name": "Haier Air Fryer (HAF-50MB)",
     "price": 18500.0,
     "url": "https://japanelectronics.com.pk/products/haier-air-fryer-haf-50mb",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier D.Freezer (HDF-345 IG Star Inverter Grey)",
@@ -6289,7 +6289,7 @@
   },
   {
     "name": "Beetro Infrared Sun Heater ISH-1220 Plus (Solar Compatible)",
-    "price": 20000.0,
+    "price": 19000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-infrared-sun-heater-ish-1220-plus-solar-compatible",
     "available": true
   },
@@ -7761,7 +7761,7 @@
     "name": "Homage Washing Machine HW-49102 Glass Gray Diamond",
     "price": 29800.0,
     "url": "https://japanelectronics.com.pk/products/homage-washing-machine-hw-49102-glass-gray-diamond",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier LED 43\" 43S81EUX (Q LED)",
@@ -8529,7 +8529,7 @@
     "name": "Dawlance No Frost Ref DMD-9060 GD",
     "price": 335000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dmd-9060-gd",
-    "available": true
+    "available": false
   },
   {
     "name": "Nasgas Electric Geyser NEG-30",
@@ -9147,7 +9147,7 @@
     "name": "Super Asia TAWM (SA-809G Black) Metal",
     "price": 62500.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-tawm-sa-809g-black-metal",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Split AC Inverter 1.0 Ton KES-1272S",
@@ -9531,7 +9531,7 @@
     "name": "Dawlance W.M (DW-7200 WB FL)",
     "price": 23500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-7200-wb-fl",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier FAWM (HW 120-BP14929S6)",
@@ -11361,7 +11361,7 @@
     "name": "Super Asia Quick Spinner SD-540",
     "price": 27800.0,
     "url": "https://japanelectronics.com.pk/products/copper-motor-spinner-sd-540-super-asia",
-    "available": true
+    "available": false
   },
   {
     "name": "Panasonic Vacuum Cleaner MC-YL620",
@@ -11505,7 +11505,7 @@
     "name": "LG Dish Washer DFB-425FP",
     "price": 239900.0,
     "url": "https://japanelectronics.com.pk/products/lg-dish-washer-dfb-425fp",
-    "available": false
+    "available": true
   },
   {
     "name": "Kenwood Split AC Inverter 1.5 Ton KEC-1867S",
@@ -11985,7 +11985,7 @@
     "name": "Beetro Cooking Range 34\" (WB-6500) 5 BRN GLS Top S.Door",
     "price": 78400.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-6500-5-brn-gls-top-s-door",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-6002) 3 BRN GLS Top D.Door",
@@ -12057,7 +12057,7 @@
     "name": "Beetro Hot Plate (MAS-302) 2 BRN Glass",
     "price": 38000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-hot-plate-mas-302-2-brn-glass",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Water Cooler 45Ltr Slim Model",

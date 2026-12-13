@@ -1,5 +1,17 @@
 [
   {
+    "name": "Dawlance Juicer DWHJ-4002 B",
+    "price": 11500.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-juicer-dwhj-4002-b",
+    "available": true
+  },
+  {
+    "name": "Dawlance Juicer DWHJ-4002 Red & Black",
+    "price": 11500.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-juicer-dwhj-4002-red-black",
+    "available": true
+  },
+  {
     "name": "DeLonghi DEDICA Pump Espresso (EC-685 Silver)",
     "price": 39999.0,
     "url": "https://japanelectronics.com.pk/products/delonghi-dedica-pump-espresso-ec-685-silver",
@@ -405,7 +417,7 @@
     "name": "Midea Split AC Inverter 1.5 Ton (MSEZ2C-18HRFN1-QC6) Extreme+ Grey",
     "price": 165000.0,
     "url": "https://japanelectronics.com.pk/products/midea-split-ac-inverter-1-5-ton-msez2c-18hrfn1-qc6-extreme-grey",
-    "available": false
+    "available": true
   },
   {
     "name": "Midea Split AC Inverter 1.0 Ton (MSEZ2B-12HRFN1-QC6) Extreme+ Grey",
@@ -435,7 +447,7 @@
     "name": "Philips Iron GC-160",
     "price": 15500.0,
     "url": "https://japanelectronics.com.pk/products/philips-iron-gc-161",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Ref HRF-346 IDRA (Red)",
@@ -555,7 +567,7 @@
     "name": "LG FAWM (FOZ6DRPK4)",
     "price": 382000.0,
     "url": "https://japanelectronics.com.pk/products/lg-fawm-foz6drpk4",
-    "available": true
+    "available": false
   },
   {
     "name": "LG FAWM (FOZ8DYPK4)",
@@ -675,7 +687,7 @@
     "name": "Haier FAWM (HW 90-BP12357S8)",
     "price": 145000.0,
     "url": "https://japanelectronics.com.pk/products/haier-fawm-hw-90-bp12357s8",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier FAWM (HW 100-BP12357S8)",
@@ -685,13 +697,13 @@
   },
   {
     "name": "Haier FAWM (HW 140-BD14697WU1 1/1/12KG) 3 Drums",
-    "price": 600000.0,
+    "price": 580000.0,
     "url": "https://japanelectronics.com.pk/products/haier-fawm-hw-140-bd14697wu1-1-1-12kg-3-drums",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier FAWM (HWD 240-BD12LGNU1)",
-    "price": 1000000.0,
+    "price": 950000.0,
     "url": "https://japanelectronics.com.pk/products/haier-fawm-hwd-240-bd12lgnu1",
     "available": false
   },
@@ -855,7 +867,7 @@
     "name": "PEL Ref (PRGD-6470 Purple Blaze)",
     "price": 99900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prgd-6470-purple-blaze",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL Ref (PRINVOGDDT-6370 CGD Silver Strip Black)Digitron Ultra Inverter",
@@ -885,7 +897,7 @@
     "name": "PEL Ref (PRINVOGDDT-22270 CGD Silver Strip Grey) Digitron Ultra Inverter",
     "price": 125900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvogddt-22270-cgd-silver-strip-grey-digitron-ultra-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL Ref (PRINVOGDDT-21970 CGD Silver Strip Black) Digitron Ultra Inverteron",
@@ -1227,7 +1239,7 @@
     "name": "HAIER REF HRF-418 IARA+",
     "price": 109000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-418-iara",
-    "available": true
+    "available": false
   },
   {
     "name": "HAIER REF HRF-458 IFPA",
@@ -1261,7 +1273,7 @@
   },
   {
     "name": "DAWLANCE REF 9193 LF AVANTE DIAMOND PURPLE",
-    "price": 95000.0,
+    "price": 97000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9193-lf-avante-diamond-purple",
     "available": false
   },
@@ -1269,17 +1281,17 @@
     "name": "Dawlance No Frost Ref DMD-7951 GD (Inverter)",
     "price": 235000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dmd-7951-gd-inverter",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance No Frost Ref DMD-7951 (Inverter INOX)",
-    "price": 213000.0,
+    "price": 214000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dmd-7951-inverter-inox",
     "available": false
   },
   {
     "name": "Dawlance REF 9178 LF Icemax Mist Green",
-    "price": 95000.0,
+    "price": 98000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-icemax-mist-green",
     "available": true
   },
@@ -1291,19 +1303,19 @@
   },
   {
     "name": "DAWLANCE REF 91999 ACCE PRO CRIMSON RED",
-    "price": 118000.0,
+    "price": 120000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-91999-acce-pro-crimson-red",
     "available": true
   },
   {
     "name": "DAWLANCE REF 91999 ACCE PRO MEADOW GREEN",
-    "price": 118000.0,
+    "price": 120000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-91999-acce-pro-meadow-green",
     "available": true
   },
   {
     "name": "DAWLANCE REF 91999 ACCE CORAL RED",
-    "price": 112000.0,
+    "price": 114000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-91999-acce-coral-red-1",
     "available": true
   },
@@ -1327,7 +1339,7 @@
   },
   {
     "name": "Dawlance REF 9178 LF Icemax Midnight Blue",
-    "price": 95000.0,
+    "price": 98000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-icemax-midnight-blue",
     "available": true
   },
@@ -1833,7 +1845,7 @@
     "name": "PHILIPS LADY SHAVER (HP-6317)",
     "price": 4900.0,
     "url": "https://japanelectronics.com.pk/products/philips-lady-shaver-hp-6317",
-    "available": true
+    "available": false
   },
   {
     "name": "PHILIPS HAIR TRIMMER 3505",
@@ -1983,7 +1995,7 @@
     "name": "Haier LED 65\" 65S80GUX (Q LED)",
     "price": 191000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-65-65s80gux-q-led",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier LED 75\" 75K85FUX (4K + SMART)",
@@ -2089,7 +2101,7 @@
   },
   {
     "name": "DAWLANCE SPLIT AC INVERTER 1.5 TON DAC-MAGNA T3 30 (PLAIN SILVER)",
-    "price": 158000.0,
+    "price": 160000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-t3-30-plain-silver",
     "available": true
   },
@@ -2317,7 +2329,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna T3 30 (Milky White Textured)",
-    "price": 155000.0,
+    "price": 158000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-t3-30-milky-white-textured",
     "available": true
   },
@@ -2325,7 +2337,7 @@
     "name": "HAIER SPLIT AC INVERTER 1.5 TON HSU-19HFPAA (SILVER)",
     "price": 137000.0,
     "url": "https://japanelectronics.com.pk/products/haier-split-ac-inverter-1-5-ton-hsu-19hfpaa-silver",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Split AC Inverter 1.5 Ton HSU-19HFPAA013DC (Golden)",
@@ -2455,9 +2467,9 @@
   },
   {
     "name": "Dawlance Fully Automatic Washing Machine DWT 1470 PL",
-    "price": 85900.0,
+    "price": 90000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-fully-automatic-washing-machine-dwt-1470-pl",
-    "available": false
+    "available": true
   },
   {
     "name": "Orient Split AC Inverter 1.5 Ton Super 20S Mirror Black T3+",
@@ -2563,13 +2575,13 @@
   },
   {
     "name": "Beetro Blender & Grinder (BB-18)",
-    "price": 26500.0,
+    "price": 28900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-blender-grinder-bb-18",
-    "available": false
+    "available": true
   },
   {
     "name": "Beetro Blender & Grinder (BB-17)",
-    "price": 21900.0,
+    "price": 24900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-blender-grinder-bb-17",
     "available": true
   },
@@ -2611,7 +2623,7 @@
   },
   {
     "name": "Dawlance REF 9173 Digital Pro Magnetic Red",
-    "price": 98000.0,
+    "price": 100000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9173-digital-pro-magnetic-red",
     "available": true
   },
@@ -2691,7 +2703,7 @@
     "name": "VGR Hair Trimmer (V-075)",
     "price": 4000.0,
     "url": "https://japanelectronics.com.pk/products/vgr-hair-trimmer-v-075",
-    "available": true
+    "available": false
   },
   {
     "name": "PHILIPS HAIR TRIMMER (MG-7715/13)",
@@ -2989,19 +3001,19 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton Sprinter X 30 (T3)",
-    "price": 140000.0,
+    "price": 135000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-sprinter-x-30-t3",
     "available": true
   },
   {
     "name": "Dawlance Split AC Inverter 1.0 Ton Chillex 15",
-    "price": 100000.0,
+    "price": 97000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-0-ton-chillex-15",
     "available": false
   },
   {
     "name": "Dawlance Split AC Inverter 1.0 Ton Cruise+ 15",
-    "price": 100000.0,
+    "price": 97000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-0-ton-cruise-15",
     "available": false
   },
@@ -3481,25 +3493,25 @@
   },
   {
     "name": "Dawlance REF 9193 Acce Pro Meadow Green",
-    "price": 110000.0,
+    "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9193-acce-pro-meadow-green",
     "available": true
   },
   {
     "name": "Dawlance REF 9193 Acce Pro Crimson Red",
-    "price": 110000.0,
+    "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9193-acce-pro-crimson-red",
     "available": true
   },
   {
     "name": "Dawlance REF 9191 Acce Pro Meadow Green",
-    "price": 105000.0,
+    "price": 107000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9191-acce-pro-meadow-green",
     "available": true
   },
   {
     "name": "Dawlance REF 9191 Acce Pro Crimson Red",
-    "price": 105000.0,
+    "price": 107000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9191-acce-pro-crimson-red",
     "available": true
   },
@@ -3511,7 +3523,7 @@
   },
   {
     "name": "Dawlance REF 9178 Graze + Gem Black",
-    "price": 103000.0,
+    "price": 110000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-graze-gem-black",
     "available": true
   },
@@ -3535,7 +3547,7 @@
   },
   {
     "name": "Dawlance REF 9173 Graze + Gem Black (GD INV)",
-    "price": 97000.0,
+    "price": 105000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9173-graze-gem-black-gd-inv",
     "available": true
   },
@@ -3613,7 +3625,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna T3 30 (Milky White Plain)",
-    "price": 155000.0,
+    "price": 158000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-t3-30-milky-white-plain",
     "available": true
   },
@@ -4075,25 +4087,25 @@
   },
   {
     "name": "Dawlance REF 9173 WB Avante + Midnight Green (GD INV)",
-    "price": 98000.0,
+    "price": 102000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9173-wb-avante-midnight-green-gd-inv",
     "available": true
   },
   {
     "name": "Dawlance REF 9191 Graze + Gem Black (GD INV)",
-    "price": 108000.0,
+    "price": 115000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9191-graze-gem-black-gd-inv",
     "available": true
   },
   {
     "name": "Dawlance REF 9191 WB Avante + Midnight Green (GD INV)",
-    "price": 110000.0,
+    "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9191-wb-avante-midnight-green-gd-inv",
     "available": true
   },
   {
     "name": "Dawlance REF 9193 Graze + Gem Black (GD INV)",
-    "price": 112000.0,
+    "price": 120000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9193-graze-gem-black-gd-inv",
     "available": false
   },
@@ -4135,7 +4147,7 @@
   },
   {
     "name": "Dawlance Ref 9140 WB D-Solar Line Hairline Silver",
-    "price": 68800.0,
+    "price": 70800.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9140-wb-d-solar-line-hairline-silver",
     "available": false
   },
@@ -4177,7 +4189,7 @@
   },
   {
     "name": "Dawlance REF 91999 Avante + Midnight Green (GD INV)",
-    "price": 125000.0,
+    "price": 127000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-91999-avante-midnight-green-gd-inv",
     "available": true
   },
@@ -4203,7 +4215,7 @@
     "name": "Haier Digital Inverter Refrigerator HRF-316 IARA+ Red",
     "price": 92000.0,
     "url": "https://japanelectronics.com.pk/products/haier-digital-inverter-refrigerator-hrf-316-iara-red",
-    "available": true
+    "available": false
   },
   {
     "name": "TCL LED 85\" 85C6K (Mini Q LED)",
@@ -4341,7 +4353,7 @@
     "name": "Haier D.Freezer (HDF-545 Inverter)",
     "price": 133500.0,
     "url": "https://japanelectronics.com.pk/products/haier-deep-freezer-hdf-545i-inverter",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier Deep Freezer HDF-285SD-01",
@@ -4435,7 +4447,7 @@
   },
   {
     "name": "Dawlance Vertical Freezer 1035WB GD Avante + Cloud White",
-    "price": 99999.0,
+    "price": 110000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-vertical-freezer-1035wb-gd-avante-cloud-white",
     "available": true
   },
@@ -4593,7 +4605,7 @@
     "name": "Cherry Room Air Cooler CR-4200 AC",
     "price": 24900.0,
     "url": "https://japanelectronics.com.pk/products/cherry-room-air-cooler-cr-4200-ac",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia Room Air Cooler ECM-5500 Plus",
@@ -4720,18 +4732,6 @@
     "price": 17500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-food-processor-wf-1853",
     "available": false
-  },
-  {
-    "name": "Dawlance Juicer DWHJ-4002 Red & Black",
-    "price": 11500.0,
-    "url": "https://japanelectronics.com.pk/products/dawlance-juicer-dwhj-4002-red-black",
-    "available": true
-  },
-  {
-    "name": "Dawlance Juicer DWHJ-4002 B",
-    "price": 11500.0,
-    "url": "https://japanelectronics.com.pk/products/dawlance-juicer-dwhj-4002-b",
-    "available": true
   },
   {
     "name": "ANEX Juicer Blender Grinder 4 IN 1 189",
@@ -5313,7 +5313,7 @@
     "name": "HAIER SBS REF HRF-578TBG (IOT)",
     "price": 213000.0,
     "url": "https://japanelectronics.com.pk/products/haier-sbs-ref-hrf-578tbg-iot",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance AC 1.0 Ton split Inverter Powercon X 15",
@@ -5449,7 +5449,7 @@
   },
   {
     "name": "Dawlance AC 2.0 ton Split Inverter Elegance 45",
-    "price": 182000.0,
+    "price": 186000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ac-2-0-ton-split-inverter-elegance-45",
     "available": false
   },
@@ -5503,31 +5503,31 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton Powercon X 30 (T3)",
-    "price": 140000.0,
+    "price": 135000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-powercon-x-30-t3",
     "available": true
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton Inspire Pro 30 (T3)",
-    "price": 140000.0,
+    "price": 135000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-inspire-pro-30-t3",
     "available": true
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Hyper T3 White Home Whiz",
-    "price": 160000.0,
+    "price": 158000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-hyper-t3-white-home-whiz",
     "available": true
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton Cruise+ 30",
-    "price": 115000.0,
+    "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-cruise-30",
     "available": true
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton Chillex 30",
-    "price": 115000.0,
+    "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-chillex-30",
     "available": false
   },
@@ -5539,19 +5539,19 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.0 Ton Sprinter X 15 (T3)",
-    "price": 115000.0,
+    "price": 110000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-0-ton-sprinter-x-15-t3",
     "available": true
   },
   {
     "name": "Dawlance Split AC Inverter 1.0 Ton Powercon X 15 (T3)",
-    "price": 115000.0,
+    "price": 110000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-0-ton-powercon-x-15-t3",
     "available": false
   },
   {
     "name": "Dawlance Split AC Inverter 1.0 Ton Inspire Pro 15 (T3)",
-    "price": 115000.0,
+    "price": 110000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-0-ton-inspire-pro-15-t3",
     "available": true
   },
@@ -5707,7 +5707,7 @@
   },
   {
     "name": "Dawlance Refrigerator 91999 Avante + Platinium Silver (GD INV)",
-    "price": 125000.0,
+    "price": 127000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-91999-avante-platinium-silver-gd-inv",
     "available": true
   },
@@ -5755,7 +5755,7 @@
   },
   {
     "name": "Dawlance Refrigerator 9193 LF Avante + Platinum Silver (GD INV)",
-    "price": 115000.0,
+    "price": 117000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9193-lf-avante-platinum-silver-gd-inv",
     "available": true
   },
@@ -5965,13 +5965,13 @@
   },
   {
     "name": "Dawlance Refrigerator 9193 LF Avante + Sapphire Purple",
-    "price": 115000.0,
+    "price": 117000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9193-lf-avante-sapphire-purple",
     "available": false
   },
   {
     "name": "Dawlance Refrigerator 91999 Avante + Ruby Red (GD INV)",
-    "price": 125000.0,
+    "price": 127000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-91999-avante-ruby-red-gd-inv",
     "available": false
   },
@@ -5995,13 +5995,13 @@
   },
   {
     "name": "Dawlance Refrigerator 9173 WB Avante + Ruby Red (GD INV)",
-    "price": 98000.0,
+    "price": 102000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9173-wb-avante-ruby-red-gd-inv",
     "available": false
   },
   {
     "name": "Dawlance Refrigerator 9178 LF Avante + Sapphire Purple",
-    "price": 104000.0,
+    "price": 106000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9178-lf-avante-sapphire-purple",
     "available": false
   },
@@ -6535,7 +6535,7 @@
   },
   {
     "name": "Dawlance Refrigerator 9178 LF Avante + Ruby Red (GD INV)",
-    "price": 104000.0,
+    "price": 106000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-avante-ruby-red-gd-inv",
     "available": false
   },
@@ -6673,7 +6673,7 @@
   },
   {
     "name": "Dawlance Ref 9149 WB D-Solar Line Hairline Silver",
-    "price": 71900.0,
+    "price": 73900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9149-wb-d-solar-line-hairline-silver",
     "available": false
   },
@@ -7015,7 +7015,7 @@
   },
   {
     "name": "Haier Floor Standing AC 2.0 Ton HSU-24HJ/013/023USDC Inverter",
-    "price": 328000.0,
+    "price": 280000.0,
     "url": "https://japanelectronics.com.pk/products/haier-floor-standing-ac-2-0-ton-hsu-24hj-013-023usdc-inverter",
     "available": false
   },
@@ -7129,7 +7129,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.0 Ton DAC-Elegance Pro 15",
-    "price": 118000.0,
+    "price": 121000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-0-ton-dac-elegance-pro-15",
     "available": false
   },
@@ -7351,7 +7351,7 @@
   },
   {
     "name": "Dawlance Automatic Washing Machine DWT-1166 X ADS+",
-    "price": 85000.0,
+    "price": 87000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-automatic-washing-machine-dwt-1166-x-ads",
     "available": true
   },
@@ -7387,7 +7387,7 @@
   },
   {
     "name": "Dawlance Refrigerator 91999 Avante + Purple (GD INV)",
-    "price": 125000.0,
+    "price": 127000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-91999-avante-purple-gd-inv",
     "available": false
   },
@@ -7419,7 +7419,7 @@
     "name": "DeLonghi DEDICA Pump Espresso (EC-685 Black)",
     "price": 39999.0,
     "url": "https://japanelectronics.com.pk/products/delonghi-dedica-pump-espresso-ec-685-black",
-    "available": false
+    "available": true
   },
   {
     "name": "Kenwood Refrigerator Krf-23357/280-L New BKG Persona Plus",
@@ -7695,7 +7695,7 @@
     "name": "Haier Digital Inverter Refrigerator HRF-438 IFPA Purple",
     "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/haier-digital-inverter-refrigerator-hrf-438-ifpa-purple",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Refrigerator HRF-538 IOT Silver Grey",
@@ -7711,13 +7711,13 @@
   },
   {
     "name": "Dawlance Refrigerator 9173 WB Avante Diamond Red (GD)",
-    "price": 82900.0,
+    "price": 84900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9173-wb-avante-diamond-red-gd",
     "available": false
   },
   {
     "name": "Dawlance Refrigerator 9178 LF Avante +  Silver (GD INV)",
-    "price": 104000.0,
+    "price": 106000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-9178-lf-avante-silver-gd-inv",
     "available": true
   },
@@ -7753,7 +7753,7 @@
   },
   {
     "name": "Dawlance No Frost Ref DMD-7950 Inox",
-    "price": 240000.0,
+    "price": 255000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dmd-7950-inox",
     "available": true
   },
@@ -7761,7 +7761,7 @@
     "name": "Homage Washing Machine HW-49102 Glass Gray Diamond",
     "price": 29800.0,
     "url": "https://japanelectronics.com.pk/products/homage-washing-machine-hw-49102-glass-gray-diamond",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier LED 43\" 43S81EUX (Q LED)",
@@ -8005,7 +8005,7 @@
   },
   {
     "name": "Samsung LED 85\" 85DU8000",
-    "price": 599999.0,
+    "price": 519900.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-85-85du8000",
     "available": false
   },
@@ -8193,7 +8193,7 @@
     "name": "JBL Sound Bar 1000",
     "price": 271999.0,
     "url": "https://japanelectronics.com.pk/products/jbl-sound-bar-1000",
-    "available": false
+    "available": true
   },
   {
     "name": "JBL Cinema Sound Bar BR-800",
@@ -8223,7 +8223,7 @@
     "name": "Braun Blender JB-1023",
     "price": 20000.0,
     "url": "https://japanelectronics.com.pk/products/braun-blender-jb-1023",
-    "available": false
+    "available": true
   },
   {
     "name": "LG LED 55\" 55UA8450PSA",
@@ -8575,7 +8575,7 @@
   },
   {
     "name": "Dawlance TAWM (DWT-1006 Mystic Grey)",
-    "price": 69999.0,
+    "price": 80000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-tawm-dwt-1006-mystic-grey",
     "available": true
   },
@@ -9613,7 +9613,7 @@
   },
   {
     "name": "Dawlance REF 91999 Graze + Gem Black (GD INV)",
-    "price": 125000.0,
+    "price": 130000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-91999-graze-gem-black-gd-inv",
     "available": true
   },
@@ -9625,7 +9625,7 @@
   },
   {
     "name": "Dawlance 9193 Acce Coral Red",
-    "price": 105000.0,
+    "price": 107000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-9193-acce-coral-red",
     "available": true
   },
@@ -9679,19 +9679,19 @@
   },
   {
     "name": "Dawlance REF 9178 LF Avante Diamond Purple (GD)",
-    "price": 85000.0,
+    "price": 87000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-avante-diamond-purple-gd",
     "available": true
   },
   {
     "name": "Dawlance REF 9178 Acce Coral Red (GD)",
-    "price": 93000.0,
+    "price": 95000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-acce-coral-red-gd",
     "available": true
   },
   {
     "name": "Dawlance REF 9173 Acce Coral Red (GD)",
-    "price": 88000.0,
+    "price": 90000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9173-acce-coral-red-gd",
     "available": true
   },
@@ -9973,7 +9973,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Suave + (White)",
-    "price": 114999.0,
+    "price": 114000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-suave-white",
     "available": false
   },
@@ -10093,7 +10093,7 @@
   },
   {
     "name": "Haier Split AC Inverter 1.5 Ton HSU-20HJUV",
-    "price": 199900.0,
+    "price": 176000.0,
     "url": "https://japanelectronics.com.pk/products/haier-split-ac-inverter-1-5-ton-hsu-20hjuv",
     "available": true
   },
@@ -10123,7 +10123,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton Prima PurSense 30",
-    "price": 180000.0,
+    "price": 159000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-prima-pursense-30",
     "available": true
   },
@@ -10161,7 +10161,7 @@
     "name": "Homage Split AC Inverter 1.5 Ton HES-1822S",
     "price": 141000.0,
     "url": "https://japanelectronics.com.pk/products/homage-split-ac-inverter-1-5-ton-hes-1822s",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Split AC Inverter 1.5 Ton HSU-19HFCM023DC (White)",
@@ -10951,7 +10951,7 @@
   },
   {
     "name": "Dawlance No Frost Ref DMD-7950 GD",
-    "price": 265000.0,
+    "price": 280000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dmd-7950-gd",
     "available": true
   },
@@ -10987,7 +10987,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton Econo+ X 30",
-    "price": 145000.0,
+    "price": 147000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-econo-x-30",
     "available": false
   },
@@ -11059,7 +11059,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Hyper T3 Silver",
-    "price": 158000.0,
+    "price": 159000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-hyper-t3-silver",
     "available": true
   },
@@ -11137,7 +11137,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Hyper T3 White",
-    "price": 155000.0,
+    "price": 156000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-hyper-t3-white",
     "available": false
   },
@@ -11163,7 +11163,7 @@
     "name": "Panasonic Hand Mixer MK-GH3 WTZ",
     "price": 13900.0,
     "url": "https://japanelectronics.com.pk/products/panasonic-hand-mixer-mk-gh3-wtz",
-    "available": false
+    "available": true
   },
   {
     "name": "Panasonic Juicer MJ-CB100 W",
@@ -11575,7 +11575,7 @@
   },
   {
     "name": "Dawlance Water Dispenser WD-1051 Cloud White",
-    "price": 42000.0,
+    "price": 45000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-water-dispenser-wd-1051-cloud-white",
     "available": false
   },
@@ -11701,13 +11701,13 @@
   },
   {
     "name": "Dawlance Refrigerator 9191 WB Avante + Platinium Silver (GD INV)",
-    "price": 110000.0,
+    "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9191-wb-avante-platinium-silver-gd-inv",
     "available": true
   },
   {
     "name": "Dawlance Refrigerator 9178 LF Avante + Midnight Green (GD INV)",
-    "price": 104000.0,
+    "price": 106000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-avante-midnight-green-gd-inv",
     "available": true
   },
@@ -11809,19 +11809,19 @@
   },
   {
     "name": "Beetro Air Curtain 606DS (MS-A66 DS) Sensor",
-    "price": 89900.0,
+    "price": 94800.0,
     "url": "https://japanelectronics.com.pk/products/beetro-air-curtain-606ds-ms-a66-ds-sensor",
     "available": false
   },
   {
     "name": "Beetro Air Curtain 404DS (MS-A44 DS) Sensor",
-    "price": 61900.0,
+    "price": 65700.0,
     "url": "https://japanelectronics.com.pk/products/beetro-air-curtain-404ds-ms-a44-ds-sensor",
     "available": true
   },
   {
     "name": "Beetro Air Curtain 303DS (MS-A33 DS) Sensor",
-    "price": 57900.0,
+    "price": 62700.0,
     "url": "https://japanelectronics.com.pk/products/beetro-air-curtain-303ds-ms-a33-ds-sensor",
     "available": false
   },
@@ -12163,7 +12163,7 @@
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Mega Flex 30",
-    "price": 155000.0,
+    "price": 162000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-mega-flex-30",
     "available": true
   },
@@ -12687,7 +12687,7 @@
     "name": "Dawlance Hair Straightener (DWHS-7033)",
     "price": 8900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-hair-straightener-dwhs-7033",
-    "available": false
+    "available": true
   },
   {
     "name": "ANEX Chopper & Misc. AG-3140",
@@ -12735,7 +12735,7 @@
     "name": "Haier E-Star Top Mount Refrigerator HRF-246 EBS Silver",
     "price": 62500.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-246-ebs-silver",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Refrigerator HRF-276 EBS Silver",

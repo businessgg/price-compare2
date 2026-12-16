@@ -897,7 +897,7 @@
     "name": "PEL Ref (PRINVOGDDT-22270 CGD Silver Strip Grey) Digitron Ultra Inverter",
     "price": 125900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvogddt-22270-cgd-silver-strip-grey-digitron-ultra-inverter",
-    "available": false
+    "available": true
   },
   {
     "name": "PEL Ref (PRINVOGDDT-21970 CGD Silver Strip Black) Digitron Ultra Inverteron",
@@ -1927,7 +1927,7 @@
   },
   {
     "name": "Samsung LED 55\" QA-55Q6FAAUSMM",
-    "price": 154900.0,
+    "price": 149900.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-55-qa-55q6faausmm",
     "available": true
   },
@@ -2115,7 +2115,7 @@
     "name": "Gabba National Baby Washer (GNWM-95023)",
     "price": 20500.0,
     "url": "https://japanelectronics.com.pk/products/gabba-national-baby-washer-gnwm-95023",
-    "available": false
+    "available": true
   },
   {
     "name": "Crownline Dehumidifier MD-395",
@@ -3405,7 +3405,7 @@
     "name": "TCL LED 65\" 65P6L (4K UHD)",
     "price": 186000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-65-65p6l-4k-uhd",
-    "available": true
+    "available": false
   },
   {
     "name": "TCL LED 55\" 55P6L (4K UHD)",
@@ -3489,7 +3489,7 @@
     "name": "Gree Split AC Inverter 1.5 Ton GS-18AITH24S-T3",
     "price": 257500.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-5-ton-gs-18aith24s-t3",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance REF 9193 Acce Pro Meadow Green",
@@ -5133,7 +5133,7 @@
     "name": "JBL Sound Bar BAR-1000MK2",
     "price": 325000.0,
     "url": "https://japanelectronics.com.pk/products/jbl-sound-bar-bar-1000mk2",
-    "available": true
+    "available": false
   },
   {
     "name": "Hisense Split AC Inverter 1.5 Ton 18TV60HC T3",
@@ -5397,7 +5397,7 @@
     "name": "Haier split AC Inverter 1.0 Ton HSU-13HFCS023DC (White)",
     "price": 112000.0,
     "url": "https://japanelectronics.com.pk/products/haier-split-ac-inverter-1-0-ton-hsu-13hfcs-white",
-    "available": true
+    "available": false
   },
   {
     "name": "TCL Split AC Inverter 1.0 Ton TAC-12HES-2",
@@ -5835,7 +5835,7 @@
     "name": "Dawlance Automatic Washing Machine DWT-14711 FLT",
     "price": 85000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-automatic-washing-machine-dwt-14711-flt",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Deep Freezer CF-91997 Signature Inverter in White",
@@ -5865,7 +5865,7 @@
     "name": "Dawlance Refrigerator 91999 Avante + Silky Black (GD INV) IOT WIFI",
     "price": 135000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-refrigerator-91999-avante-silky-black-gd-inv-iot-wifi",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Refrigerator 9193 LF Avante + Silky Black (GD INV) IOT WIFI",
@@ -6109,9 +6109,9 @@
   },
   {
     "name": "Dawlance Spinner DS-9000",
-    "price": 27500.0,
+    "price": 26000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-spinner-ds-9000",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier E-Star Refrigerator HRF-216 EPB-01 Black",
@@ -8221,7 +8221,7 @@
   },
   {
     "name": "Braun Blender JB-1023",
-    "price": 20000.0,
+    "price": 21900.0,
     "url": "https://japanelectronics.com.pk/products/braun-blender-jb-1023",
     "available": true
   },
@@ -8739,7 +8739,7 @@
     "name": "Westpoint Stand Mixer (WF-4626)",
     "price": 25900.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-stand-mixer-wf-4626",
-    "available": true
+    "available": false
   },
   {
     "name": "Westpoint Rice Cooker WF-5350",
@@ -9693,7 +9693,7 @@
     "name": "Dawlance REF 9173 Acce Coral Red (GD)",
     "price": 90000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9173-acce-coral-red-gd",
-    "available": true
+    "available": false
   },
   {
     "name": "Samsung Refrigerator Side By Side RS80T5190SL (IN)",
@@ -10227,7 +10227,7 @@
     "name": "Kenwood Split AC Inverter 1.5 Ton KES-1873s",
     "price": 116900.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-5-ton-kes-1873s",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Room Air Cooler (Y-100C)",
@@ -10671,7 +10671,7 @@
     "name": "Haier Ref HRF-346 IFRA (Red)",
     "price": 101000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-346-ifra-red",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Ref HRF-316 IPRA (Red)",
@@ -11161,7 +11161,7 @@
   },
   {
     "name": "Panasonic Hand Mixer MK-GH3 WTZ",
-    "price": 13900.0,
+    "price": 12900.0,
     "url": "https://japanelectronics.com.pk/products/panasonic-hand-mixer-mk-gh3-wtz",
     "available": true
   },
@@ -11379,7 +11379,7 @@
     "name": "Dawlance Microwave Oven DW-210 S Pro",
     "price": 17200.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-microwave-oven-dw-210-s-pro",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Washing Machine DW 9200 CFL",
@@ -11961,7 +11961,7 @@
     "name": "Beetro Cooking Range 34\" (WB-8000) 3 BRN GLS Top S.Door",
     "price": 84300.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-8000-3-brn-gls-top-s-door",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-786) 5 BRN Metal Top D.Door",
@@ -12195,7 +12195,7 @@
     "name": "LG A.W.M F4R5VYGSL",
     "price": 178000.0,
     "url": "https://japanelectronics.com.pk/products/lg-a-w-m-f4r5vygsl",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier A.W.M HWD 105-B14959S8U1",
@@ -12777,7 +12777,7 @@
     "name": "Dawlance Microwave Oven DW-MD-10",
     "price": 16200.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-microwave-oven-dw-md-10",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Microwave Oven DW-MD7",

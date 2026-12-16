@@ -567,7 +567,7 @@
     "name": "LG FAWM (FOZ6DRPK4)",
     "price": 382000.0,
     "url": "https://japanelectronics.com.pk/products/lg-fawm-foz6drpk4",
-    "available": false
+    "available": true
   },
   {
     "name": "LG FAWM (FOZ8DYPK4)",
@@ -657,7 +657,7 @@
     "name": "HAIER TAWM (HWM-110-688S8)",
     "price": 71000.0,
     "url": "https://japanelectronics.com.pk/products/haier-tawm-hwm-110-688s8",
-    "available": true
+    "available": false
   },
   {
     "name": "HAIER W.M (HWM 130-1217E WHITE)",
@@ -693,7 +693,7 @@
     "name": "Haier FAWM (HW 100-BP12357S8)",
     "price": 155000.0,
     "url": "https://japanelectronics.com.pk/products/haier-fawm-hw-100-bp12357s8",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier FAWM (HW 140-BD14697WU1 1/1/12KG) 3 Drums",
@@ -747,7 +747,7 @@
     "name": "DAWLANCE TAWM (DWT-1580 INV C GLOW)",
     "price": 120000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-tawm-dwt-1580-inv-c-glow",
-    "available": true
+    "available": false
   },
   {
     "name": "DAWLANCE TAWM (DWT-1776 FLT C GLOW)",
@@ -1071,7 +1071,7 @@
     "name": "PEL REF (PRINVO-2000 GOLD SILK) VCM INVERTER",
     "price": 69900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvo-2000-gold-silk-vcm-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "LG Refrigerator Side By Side GC-L257SLRL",
@@ -1113,7 +1113,7 @@
     "name": "KENWOOD REF KRF-26757/453-L (GD) SMART INVERTER BKG",
     "price": 128000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-ref-krf-26757-453-l-gd-smart-inverter-bkg",
-    "available": true
+    "available": false
   },
   {
     "name": "KENWOOD REF KRF-25657/453-L (GD) SMART INVERTER BKG",
@@ -1281,7 +1281,7 @@
     "name": "Dawlance No Frost Ref DMD-7951 GD (Inverter)",
     "price": 235000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dmd-7951-gd-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance No Frost Ref DMD-7951 (Inverter INOX)",
@@ -1917,7 +1917,7 @@
     "name": "TCL LED 75\" 75C7L (MINI Q LED)",
     "price": 635000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-75-75c7l-mini-q-led",
-    "available": true
+    "available": false
   },
   {
     "name": "Samsung LED 65\" QA-65Q6FAAUSMN",
@@ -2691,7 +2691,7 @@
     "name": "Haier D.Freezer (HDF-405 Inverter)",
     "price": 103500.0,
     "url": "https://japanelectronics.com.pk/products/haier-d-freezer-hdf-405-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood food processor FDP 05.50GY",
@@ -3723,7 +3723,7 @@
     "name": "LG FAWM (F4R3VYG6P) 9KG",
     "price": 178000.0,
     "url": "https://japanelectronics.com.pk/products/lg-a-w-m-f4r3vyg6p",
-    "available": true
+    "available": false
   },
   {
     "name": "Samsung Upright Inverter RZ32M71207F / RR39M73107F Pigeon-Pair",
@@ -3819,7 +3819,7 @@
     "name": "Canon Fast Electric Geyser FEWH-15 LCM",
     "price": 28900.0,
     "url": "https://japanelectronics.com.pk/products/canon-fast-electric-geyser-fewh-15-lcm",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia E+G Geyser 55 Gallon (GEH-755)",
@@ -4353,7 +4353,7 @@
     "name": "Haier D.Freezer (HDF-545 Inverter)",
     "price": 133500.0,
     "url": "https://japanelectronics.com.pk/products/haier-deep-freezer-hdf-545i-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Deep Freezer HDF-285SD-01",
@@ -5559,7 +5559,7 @@
     "name": "Dawlance Split AC Inverter 1.0 Ton Aeromax 15",
     "price": 100000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-0-ton-aeromax-15",
-    "available": true
+    "available": false
   },
   {
     "name": "Waves Deep Freezer WDF-315/2150/2160 Regular Series",
@@ -5835,7 +5835,7 @@
     "name": "Dawlance Automatic Washing Machine DWT-14711 FLT",
     "price": 85000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-automatic-washing-machine-dwt-14711-flt",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Deep Freezer CF-91997 Signature Inverter in White",
@@ -6147,7 +6147,7 @@
     "name": "Haier E- Start Top Mount Refrigerator HRF-216 EBS",
     "price": 63100.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-216-ebs",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia Room Air Cooler ECM-6500 Plus",
@@ -6399,7 +6399,7 @@
     "name": "ENVIRO MICROWAVE OVEN (ENR-20XM11)",
     "price": 11490.0,
     "url": "https://japanelectronics.com.pk/products/enviro-microwave-oven-enr-20xm11",
-    "available": true
+    "available": false
   },
   {
     "name": "SAMSUNG DISH WASHER DW-60DG550FS",
@@ -7539,7 +7539,7 @@
     "name": "Dawlance Hair Dryer DWHD-7081",
     "price": 10800.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-hair-dryer-dwhd-7081",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Refrigerator HRF-316 EPR (Red Glass Door)",
@@ -7641,7 +7641,7 @@
     "name": "Beetro Electric & Gas Geyser 25 Gallon (FEG-25 16/12 Gauge)",
     "price": 61900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-25-gallon-feg-25-16-12-gauge",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Electric & Gas Geyser 35 Gallon (FEG-35 14/12 Gauge)",
@@ -7761,7 +7761,7 @@
     "name": "Homage Washing Machine HW-49102 Glass Gray Diamond",
     "price": 29800.0,
     "url": "https://japanelectronics.com.pk/products/homage-washing-machine-hw-49102-glass-gray-diamond",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier LED 43\" 43S81EUX (Q LED)",
@@ -8641,9 +8641,9 @@
   },
   {
     "name": "Canon Fast Electric Geyser FEWH-25 LCF",
-    "price": 32400.0,
+    "price": 35000.0,
     "url": "https://japanelectronics.com.pk/products/canon-fast-electric-geyser-fewh-25-lcf",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier Ref HRF-518IFFB",
@@ -8931,7 +8931,7 @@
     "name": "Westpoint Chopper WF-1097",
     "price": 13100.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-chopper-wf-1097",
-    "available": true
+    "available": false
   },
   {
     "name": "Westpoint Blender Kitchen Chef WF-443",
@@ -11043,7 +11043,7 @@
     "name": "Dawlance No Frost Ref DTM-7650 GD (Inverter IOT)",
     "price": 195000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dtm-7650-gd-inverter-iot",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Coffee Machine DWCM-5304 X",
@@ -11655,7 +11655,7 @@
     "name": "Sharp Air Fryer (AF-70RT-S3) 7L",
     "price": 48000.0,
     "url": "https://japanelectronics.com.pk/products/sharp-air-fryer-af-70rt-s3",
-    "available": true
+    "available": false
   },
   {
     "name": "ANEX Oven Toaster 3072",
@@ -11829,7 +11829,7 @@
     "name": "Beetro Gas Geyser 35 Gallon (FG-35 9/10 Gauge) Auto Ignition",
     "price": 74600.0,
     "url": "https://japanelectronics.com.pk/products/beetro-gas-geyser-35-gallon-fg-35-9-10-gauge-auto-ignition",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Gas Geyser 35 Gallon (FG-35 16/12 Gauge) Auto Ignition",
@@ -11919,7 +11919,7 @@
     "name": "Beetro Kitchen Hood 455 (CH-3455 THS) 34\" Touch + Hand Sensor",
     "price": 60700.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-455-ch-3455-ths-34-touch-hand-sensor",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Kitchen Hood (MAS-3457 THS) 34\" Touch + Hand Sensor",
@@ -12267,7 +12267,7 @@
     "name": "Dawlance Water Dispenser WD-1051 Champagne",
     "price": 42000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-water-dispenser-wd-1051-champagne",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Water Dispenser WD-1060 WGR Champagne",
@@ -12783,7 +12783,7 @@
     "name": "Dawlance Microwave Oven DW-MD7",
     "price": 16300.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-microwave-oven-dw-md7",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Washing Machine DW-10500",

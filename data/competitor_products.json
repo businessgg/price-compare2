@@ -1,5 +1,89 @@
 [
   {
+    "name": "Dawlance WM (DW-90080 Black Opaque Lid) Twin Tub",
+    "price": 35000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-wm-dw-90080-black-opaque-lid-twin-tub",
+    "available": false
+  },
+  {
+    "name": "Dawlance WM (DW-11100C) Twin Tub",
+    "price": 39500.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-wm-dw-11100c-twin-tub",
+    "available": false
+  },
+  {
+    "name": "Dawlance Washing Machine (DW-80085 Opaque Lid)",
+    "price": 20000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-washing-machine-dw-80085-opaque-lid",
+    "available": true
+  },
+  {
+    "name": "Dawlance W.M (DW-90100 Black Opaque Lid) Single Tub",
+    "price": 23500.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-90100-black-opaque-lid-single-tub",
+    "available": true
+  },
+  {
+    "name": "Dawlance W.M (DW-15135 C) Twin Tub",
+    "price": 47000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-15135-c-twin-tub",
+    "available": true
+  },
+  {
+    "name": "Dawlance W.M (DW-14150 Black Opaque Lid) Single Tub",
+    "price": 30000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-14150-black-opaque-lid-single-tub",
+    "available": true
+  },
+  {
+    "name": "Dawlance W.M (DW-10115 Black Opaque Lid) Single Tub",
+    "price": 23500.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-10115-black-opaque-lid-single-tub",
+    "available": true
+  },
+  {
+    "name": "Dawlance W.M (DW-10095 GB Black Opaque Lid) Twin Tub",
+    "price": 30000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-10095-gb-black-opaque-lid-twin-tub",
+    "available": true
+  },
+  {
+    "name": "Dawlance W.M (DW-10090 Black Opaque Lid) Twin Tub",
+    "price": 35000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-w-m-dw-10090-black-opaque-lid-twin-tub",
+    "available": true
+  },
+  {
+    "name": "Dawlance FAWM (DWF 95-1415 Mystic Grey) Inverter",
+    "price": 140000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-fawm-dwf-95-1415-mystic-grey-inverter",
+    "available": true
+  },
+  {
+    "name": "Dawlance FAWM (DWF 85-1214 Mystic Grey) Inverter",
+    "price": 134000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-fawm-dwf-85-1214-mystic-grey-inverter",
+    "available": false
+  },
+  {
+    "name": "Dawlance FAWM (DWF 105-1415 Mystic Grey) Inverter",
+    "price": 142000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-fawm-dwf-105-1415-mystic-grey-inverter",
+    "available": true
+  },
+  {
+    "name": "Dawlance FAWM (DWD 107-1414 Mystic Grey) Inverter",
+    "price": 155000.0,
+    "url": "https://japanelectronics.com.pk/products/dawlance-fawm-dwd-107-1414-mystic-grey-inverter",
+    "available": true
+  },
+  {
+    "name": "SUPER ASIA WATER DISPENSER (HC-53 GREY)",
+    "price": 35800.0,
+    "url": "https://japanelectronics.com.pk/products/super-asia-water-dispenser-hc-53-grey",
+    "available": true
+  },
+  {
     "name": "Dawlance Juicer DWHJ-4002 B",
     "price": 11500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-juicer-dwhj-4002-b",
@@ -1431,7 +1515,7 @@
     "name": "VATTI KITCHEN HOOD V-934-PK",
     "price": 136000.0,
     "url": "https://japanelectronics.com.pk/products/vatti-kitchen-hood-v-934-pk",
-    "available": true
+    "available": false
   },
   {
     "name": "VATTI GAS HOB C-820G",
@@ -2661,7 +2745,7 @@
     "name": "Gree Split AC Inverter 2.0 Ton GS-24AITH24S-T3",
     "price": 297900.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-2-0-ton-gs-24aith24s-t3",
-    "available": true
+    "available": false
   },
   {
     "name": "Gree Split AC Inverter 1.5 Ton GS-18AITH21W-T3",
@@ -2727,7 +2811,7 @@
     "name": "Haier SBS Ref HRF-578TSG (Silver)",
     "price": 210000.0,
     "url": "https://japanelectronics.com.pk/products/haier-sbs-ref-hrf-578tsg-silver",
-    "available": true
+    "available": false
   },
   {
     "name": "Orient Water Dispenser (Crystal 3 Triangle Black)",
@@ -3483,7 +3567,7 @@
     "name": "Gree Split AC Inverter 1.5 Ton GS-18AITH24W-T3",
     "price": 257500.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-5-ton-gs-18aith24w-t3",
-    "available": true
+    "available": false
   },
   {
     "name": "Gree Split AC Inverter 1.5 Ton GS-18AITH24S-T3",
@@ -3687,7 +3771,7 @@
     "name": "Gree Split AC Inverter 2.0 Ton 24ZITH-2W (T3)",
     "price": 254500.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-2-0-ton-24zith-2w-t3",
-    "available": false
+    "available": true
   },
   {
     "name": "Gree Split AC Inverter 1.5 Ton 18ZITH-2W (T3)",
@@ -4215,7 +4299,7 @@
     "name": "Haier Digital Inverter Refrigerator HRF-316 IARA+ Red",
     "price": 92000.0,
     "url": "https://japanelectronics.com.pk/products/haier-digital-inverter-refrigerator-hrf-316-iara-red",
-    "available": false
+    "available": true
   },
   {
     "name": "TCL LED 85\" 85C6K (Mini Q LED)",
@@ -5133,7 +5217,7 @@
     "name": "JBL Sound Bar BAR-1000MK2",
     "price": 325000.0,
     "url": "https://japanelectronics.com.pk/products/jbl-sound-bar-bar-1000mk2",
-    "available": true
+    "available": false
   },
   {
     "name": "Hisense Split AC Inverter 1.5 Ton 18TV60HC T3",
@@ -5247,7 +5331,7 @@
     "name": "Midea Split AC Inverter 2.0 Ton (24-HRFN) Extreme+",
     "price": 220000.0,
     "url": "https://japanelectronics.com.pk/products/midea-split-ac-inverter-2-0-ton-24-hrfn-extreme-1",
-    "available": true
+    "available": false
   },
   {
     "name": "Midea Split AC Inverter 1.5 Ton (18-HRFN) Extreme+",
@@ -6717,7 +6801,7 @@
     "name": "Homage W.M (HWM-4991 White)",
     "price": 19900.0,
     "url": "https://japanelectronics.com.pk/products/homage-w-m-hwm-4991-white",
-    "available": true
+    "available": false
   },
   {
     "name": "Homage W.M (HWM-49112 Glass Blue Bubbles)",
@@ -6765,7 +6849,7 @@
     "name": "Dawlance Washing Machine DW-6100 W",
     "price": 24900.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-washing-machine-dw-6100-w",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance W.M (DW-10600 W FL)",
@@ -6825,7 +6909,7 @@
     "name": "Super Asia Electric Geyser EH-670",
     "price": 25900.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-electric-geyser-eh-670",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia Electric Geyser EH-660",
@@ -7539,7 +7623,7 @@
     "name": "Dawlance Hair Dryer DWHD-7081",
     "price": 10800.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-hair-dryer-dwhd-7081",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier Refrigerator HRF-316 EPR (Red Glass Door)",
@@ -10671,7 +10755,7 @@
     "name": "Haier Ref HRF-346 IFRA (Red)",
     "price": 101000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-346-ifra-red",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier Ref HRF-316 IPRA (Red)",
@@ -12195,7 +12279,7 @@
     "name": "LG A.W.M F4R5VYGSL",
     "price": 178000.0,
     "url": "https://japanelectronics.com.pk/products/lg-a-w-m-f4r5vygsl",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier A.W.M HWD 105-B14959S8U1",

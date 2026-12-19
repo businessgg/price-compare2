@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-19T13:44:06.914396+00:00",
+  "last_updated": "2026-12-19T17:59:16.276346+00:00",
   "my_store_name": "Bismillah Electronics",
   "competitor_name": "Japan Electronics",
   "total_my_products": 1489,
-  "total_competitor_products": 2175,
+  "total_competitor_products": 2176,
   "matched_count": 1006,
   "results": [
     {
@@ -20851,6 +20851,20 @@
       "status": "matched",
       "price_diff": 28000.0,
       "cheaper": "competitor"
+    },
+    {
+      "product_name": "LG LED 65\" 65QNED70B (Mini QLED)",
+      "my_price": null,
+      "my_available": null,
+      "my_url": null,
+      "competitor_name": "LG LED 65\" 65QNED70B (Mini QLED)",
+      "competitor_price": 380000.0,
+      "competitor_available": true,
+      "competitor_url": "https://japanelectronics.com.pk/products/lg-led-65-65qned70b-mini-qled",
+      "match_confidence": 0,
+      "status": "only_competitor",
+      "price_diff": null,
+      "cheaper": null
     },
     {
       "product_name": "KENWOOD W.M (KWM-21059 GREEN FLOWER OPAL) TWIN TUB",

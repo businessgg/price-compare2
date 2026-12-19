@@ -3,19 +3,19 @@
     "name": "KENWOOD W.M (KWM-21059 GREEN FLOWER OPAL) TWIN TUB",
     "price": 32100.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-w-m-kwm-21059-green-flower-opal-twin-tub",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance WM (DW-90080 Black Opaque Lid) Twin Tub",
     "price": 35000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-wm-dw-90080-black-opaque-lid-twin-tub",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance WM (DW-11100C) Twin Tub",
     "price": 39500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-wm-dw-11100c-twin-tub",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Washing Machine (DW-80085 Opaque Lid)",
@@ -153,7 +153,7 @@
     "name": "Enviro Oven Toaster ENR-OT-25",
     "price": 18900.0,
     "url": "https://japanelectronics.com.pk/products/enviro-oven-toaster-enr-ot-25",
-    "available": true
+    "available": false
   },
   {
     "name": "Orient LED 55 Inch Nexus 55s (QLED) Silver",
@@ -411,7 +411,7 @@
     "name": "Samsung LED 43\" UA-43F6000FUSMM",
     "price": 77900.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-43-ua-43f6000fusmm-1",
-    "available": true
+    "available": false
   },
   {
     "name": "Hisense LED 75\" 75A6N (4K UHD Google TV)",
@@ -1821,7 +1821,7 @@
     "name": "REMINGTON HAIR DRYER D5901",
     "price": 15500.0,
     "url": "https://japanelectronics.com.pk/products/remington-hair-dryer-d5901",
-    "available": true
+    "available": false
   },
   {
     "name": "REMINGTON HAIR CURLER CI5318",
@@ -2163,7 +2163,7 @@
     "name": "Kenwood Split AC Inverter 1.0 Ton KLP-12B02S T3 (Luxury Pro)",
     "price": 125000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-0-ton-klp-12b02s-t3-luxury-pro",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier Floor Standing AC 2.0 Ton HPU-24HE/012WSDC (X-IK) T3 Plus Inverter",
@@ -2373,7 +2373,7 @@
     "name": "Gree Split AC Inverter 1.5 Ton 18PITH18W",
     "price": 179900.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-5-ton-18pith18w",
-    "available": true
+    "available": false
   },
   {
     "name": "LG SPLIT AC INVERTER 2.0 TON S4NWBDK2F31 (T3)",
@@ -2403,7 +2403,7 @@
     "name": "Haier Split AC Inverter 1.0 Ton HSU-13HFS013 T3 Pro (Silver)",
     "price": 128000.0,
     "url": "https://japanelectronics.com.pk/products/haier-split-ac-inverter-1-0-ton-hsu-13hfs013-t3-pro-silver",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Split AC Inverter 1.0 Ton HSU-13HFS013 T3 Pro (Golden)",
@@ -2787,7 +2787,7 @@
     "name": "Kenwood food processor FDP 05.50GY",
     "price": 27899.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-food-processor-fdp-05",
-    "available": true
+    "available": false
   },
   {
     "name": "VGR Hair Trimmer (V-075)",
@@ -3645,7 +3645,7 @@
     "name": "Dawlance REF 9173 Acce Pro Meadow Green (GD)",
     "price": 95000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9173-acce-pro-meadow-green-gd",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance REF 9173 Acce Pro Crimson Red (GD)",
@@ -3703,21 +3703,21 @@
   },
   {
     "name": "Kenwood Split AC Inverter 1.5 Ton KGP-18C03S T3 (Glory Plus)",
-    "price": 121000.0,
+    "price": 125000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-5-ton-kgp-18c03s-t3-glory-plus",
     "available": false
   },
   {
     "name": "Kenwood Split AC Inverter 1.5 Ton KGP-18C01S T3 (Glory Pro)",
-    "price": 121000.0,
+    "price": 125000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-5-ton-kgp-18c01s-t3-glory-pro",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton DAC-Magna T3 30 (Milky White Plain)",
     "price": 158000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-split-ac-inverter-1-5-ton-dac-magna-t3-30-milky-white-plain",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia Room Air Cooler ECM-4600 Plus (Inverter)",
@@ -3789,7 +3789,7 @@
     "name": "Gree Split AC Inverter 1.0 Ton 12ZITH-2W (T3)",
     "price": 153900.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-0-ton-12zith-2w-t3",
-    "available": false
+    "available": true
   },
   {
     "name": "PEL Water Dispenser (PWD-316 Premier White/Black)",
@@ -3831,7 +3831,7 @@
     "name": "Kenwood Split AC Inverter 1.5 Ton KES-1875S",
     "price": 128000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-split-ac-inverter-1-5-ton-kes-1875s",
-    "available": true
+    "available": false
   },
   {
     "name": "Samsung FAWM (WW90DG5U34AEGU)",
@@ -4491,7 +4491,7 @@
     "name": "Dawlance D.Freezer DF-500DD (Inverter White)",
     "price": 103500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-d-freezer-df-500dd-inverter-white",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL Deep Freezer (PDIN70-150) Arctic Inverter On",
@@ -5187,7 +5187,7 @@
     "name": "PEL Split AC Inverter 1.5 Ton 18K Atom",
     "price": 112900.0,
     "url": "https://japanelectronics.com.pk/products/pel-split-ac-inverter-1-5-ton-18k-atom",
-    "available": true
+    "available": false
   },
   {
     "name": "Xiaomi LED 65\" 65A PRO 2026",
@@ -7311,7 +7311,7 @@
     "name": "ANEX Juicer Blender Grinder 190",
     "price": 15800.0,
     "url": "https://japanelectronics.com.pk/products/anex-juicer-blender-grinder-190",
-    "available": true
+    "available": false
   },
   {
     "name": "ANEX Juicer (AG-92)",
@@ -7341,7 +7341,7 @@
     "name": "ANEX Hand Mixer (AG-822)",
     "price": 10500.0,
     "url": "https://japanelectronics.com.pk/products/anex-hand-mixer-ag-822",
-    "available": true
+    "available": false
   },
   {
     "name": "ANEX Hand Mixer (AG-821)",
@@ -7413,7 +7413,7 @@
     "name": "Homage Microwave Oven HDG-451S",
     "price": 36100.0,
     "url": "https://japanelectronics.com.pk/products/homage-microwave-oven-hdg-451s",
-    "available": true
+    "available": false
   },
   {
     "name": "Homage Water Dispenser HWD-49432 Blg",
@@ -7677,7 +7677,7 @@
     "name": "TCL AC 1.5 Ton Split Inverter TAC-18T5-SMT-C",
     "price": 185000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-ac-1-5-ton-split-inverter-tac-18t5-smt-c",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Room Air Cooler Y-90C",
@@ -7731,7 +7731,7 @@
     "name": "Beetro Electric & Gas Geyser 25 Gallon (FEG-25 16/12 Gauge)",
     "price": 61900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-25-gallon-feg-25-16-12-gauge",
-    "available": false
+    "available": true
   },
   {
     "name": "Beetro Electric & Gas Geyser 35 Gallon (FEG-35 14/12 Gauge)",
@@ -8733,7 +8733,7 @@
     "name": "Canon Fast Electric Geyser FEWH-25 LCF",
     "price": 35000.0,
     "url": "https://japanelectronics.com.pk/products/canon-fast-electric-geyser-fewh-25-lcf",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Ref HRF-518IFFB",
@@ -9069,7 +9069,7 @@
     "name": "Westpoint Blender & Grinder (WF-303 White)",
     "price": 10500.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-blender-grinder-wf-303-white",
-    "available": true
+    "available": false
   },
   {
     "name": "Philips Garment Steamer STE-1020/46",
@@ -9213,7 +9213,7 @@
     "name": "Enviro Microwave Oven (ENR-20XM14 20Ltr) Warmer",
     "price": 11490.0,
     "url": "https://japanelectronics.com.pk/products/enviro-microwave-oven-enr-20xm14-20ltr-warmer",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia TAWM (SA-812 I Graphite) Auto Inverter Metal",
@@ -9357,7 +9357,7 @@
     "name": "Orient Water Dispenser (Marvel 3 Blaze Red)",
     "price": 36999.0,
     "url": "https://japanelectronics.com.pk/products/orient-water-dispenser-marvel-3-blaze-red",
-    "available": true
+    "available": false
   },
   {
     "name": "Orient Water Dispenser (Marvel 3 Blaze Grey)",
@@ -9753,7 +9753,7 @@
     "name": "Kenwood Ref Krf-Invertech 23357/280-L (GD) MRG",
     "price": 95000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-ref-krf-invertech-23357-280-l-gd-mrg",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Ref Krf-Inverter 25557/400-L (VCM) Pearl Blue",
@@ -10983,7 +10983,7 @@
     "name": "Dawlance Electric Kettle DWEK-4215 G",
     "price": 9500.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-electric-kettle-dwek-4215-g",
-    "available": true
+    "available": false
   },
   {
     "name": "ANEX Meat Grinder 3060",
@@ -11553,7 +11553,7 @@
     "name": "Royal Dryer RD-110 (Plastic)",
     "price": 24500.0,
     "url": "https://japanelectronics.com.pk/products/royal-dryer-rd-110-plastic",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier A.W.M HWM 120-1678ES8",
@@ -12057,7 +12057,7 @@
     "name": "Beetro Cooking Range 34\" (WB-786) 5 BRN Metal Top D.Door",
     "price": 61800.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-786-5-brn-metal-top-d-door",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance LED TV 50 Inch 50G22",
@@ -12285,7 +12285,7 @@
     "name": "LG A.W.M F4R5VYGSL",
     "price": 178000.0,
     "url": "https://japanelectronics.com.pk/products/lg-a-w-m-f4r5vygsl",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier A.W.M HWD 105-B14959S8U1",

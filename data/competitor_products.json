@@ -123,7 +123,7 @@
     "name": "Enviro Microwave Oven (ENR-20XM20 20Ltr) Warmer",
     "price": 13000.0,
     "url": "https://japanelectronics.com.pk/products/enviro-microwave-oven-enr-20xm20-20ltr-warmer",
-    "available": true
+    "available": false
   },
   {
     "name": "TCL LED TV 75C8L (Mini LED)",
@@ -447,7 +447,7 @@
     "name": "Hisense LED 43\" 43Q6Q (4K Q LED)",
     "price": 92900.0,
     "url": "https://japanelectronics.com.pk/products/hisense-led-43-43q6q-4k-q-led",
-    "available": false
+    "available": true
   },
   {
     "name": "Hisense LED 40\" 40A4Q (FHD Google TV)",
@@ -2787,7 +2787,7 @@
     "name": "Haier D.Freezer (HDF-405 Inverter)",
     "price": 103500.0,
     "url": "https://japanelectronics.com.pk/products/haier-d-freezer-hdf-405-inverter",
-    "available": false
+    "available": true
   },
   {
     "name": "Kenwood food processor FDP 05.50GY",
@@ -5901,7 +5901,7 @@
     "name": "TCL T5 AC Inverter 1.5 Ton (TAC-18T5-SMT-S)",
     "price": 185000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-t5-ac-inverter-1-5-ton-tac-18t5-smt-s",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier LED TV 65 Inch H65P7UX",
@@ -5949,7 +5949,7 @@
     "name": "Kenwood Refrigerator Krf-22257/220-L (GD) New MRG Persona Plus",
     "price": 71000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-refrigerator-krf-22257-220-l-gd-new-mrg-persona-plus",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Refrigerator 91999 Avante + Silky Red (GD INV) IOT WIFI",
@@ -7317,7 +7317,7 @@
     "name": "ANEX Juicer Blender Grinder 190",
     "price": 15800.0,
     "url": "https://japanelectronics.com.pk/products/anex-juicer-blender-grinder-190",
-    "available": true
+    "available": false
   },
   {
     "name": "ANEX Juicer (AG-92)",
@@ -8761,7 +8761,7 @@
   },
   {
     "name": "ANEX Garment Steamer (AG-1120)",
-    "price": 25010.0,
+    "price": 25750.0,
     "url": "https://japanelectronics.com.pk/products/anex-garment-steamer-ag-1120",
     "available": true
   },
@@ -10657,7 +10657,7 @@
   },
   {
     "name": "Royal Air Purifier RAP-5000",
-    "price": 27900.0,
+    "price": 29900.0,
     "url": "https://japanelectronics.com.pk/products/royal-air-purifier-rap-5000",
     "available": true
   },
@@ -11265,7 +11265,7 @@
     "name": "Panasonic Juicer MJ-CB100 W",
     "price": 37900.0,
     "url": "https://japanelectronics.com.pk/products/panasonic-juicer-mj-cb100-w",
-    "available": true
+    "available": false
   },
   {
     "name": "Panasonic Hand Mixer MK-GB3",
@@ -11847,7 +11847,7 @@
     "name": "Super Asia A.W.M SA-809 G White",
     "price": 60000.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-a-w-m-sa-809-g-white",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Built in Microwave Oven DBMO 25 BG Series",
@@ -12661,7 +12661,7 @@
   },
   {
     "name": "ANEX Big Chopper 3048 Stainless Steel Blades",
-    "price": 16400.0,
+    "price": 16870.0,
     "url": "https://japanelectronics.com.pk/products/anex-big-chopper-3048",
     "available": true
   },

@@ -7,7 +7,7 @@
   },
   {
     "name": "KENWOOD W.M (KWM-21059 GREEN FLOWER OPAL) TWIN TUB",
-    "price": 32100.0,
+    "price": 33300.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-w-m-kwm-21059-green-flower-opal-twin-tub",
     "available": false
   },
@@ -439,7 +439,7 @@
   },
   {
     "name": "Hisense LED 55\" 55Q6Q (4K Q LED)",
-    "price": 130000.0,
+    "price": 134000.0,
     "url": "https://japanelectronics.com.pk/products/hisense-led-55-55q6q-4k-q-led",
     "available": true
   },
@@ -451,7 +451,7 @@
   },
   {
     "name": "Hisense LED 40\" 40A4Q (FHD Google TV)",
-    "price": 62900.0,
+    "price": 62200.0,
     "url": "https://japanelectronics.com.pk/products/hisense-led-40-40a4q-fhd-google-tv",
     "available": false
   },
@@ -697,7 +697,7 @@
   },
   {
     "name": "KENWOOD FAWM (KWM-10005FAT DG)",
-    "price": 92300.0,
+    "price": 99900.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-tawm-kwm-10005fat-dg",
     "available": false
   },
@@ -927,7 +927,7 @@
     "name": "PEL Ref (PRINVOFGD-6470 Maroon Blaze) Flat Glass Inverteron",
     "price": 107900.0,
     "url": "https://japanelectronics.com.pk/products/pel-ref-prinvofgd-6470-maroon-blaze-flat-glass-inverteron",
-    "available": true
+    "available": false
   },
   {
     "name": "PEL Ref (PRINVOFGD-6370 Hazel Red Blaze) Flat Glass Inverteron",
@@ -1359,7 +1359,7 @@
     "name": "HAIER REF HRF-276 IPRA (RED)",
     "price": 78000.0,
     "url": "https://japanelectronics.com.pk/products/haier-ref-hrf-276-ipra-red",
-    "available": false
+    "available": true
   },
   {
     "name": "DAWLANCE REF 9191 ACCE CORAL RED",
@@ -2083,7 +2083,7 @@
   },
   {
     "name": "HISENSE LED 85\" 85Q6N (Q LED)",
-    "price": 399900.0,
+    "price": 419900.0,
     "url": "https://japanelectronics.com.pk/products/hisense-led-85-85q6n-q-led",
     "available": false
   },
@@ -2109,7 +2109,7 @@
     "name": "Haier LED 50\" 50S80GUX (Q LED)",
     "price": 109000.0,
     "url": "https://japanelectronics.com.pk/products/haier-led-50-50s80gux-q-led",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Built in Oven MAS-1010 (Electric + Gas)",
@@ -2463,7 +2463,7 @@
     "name": "Nasgas Semi Instant Electric Geyser SEM-300",
     "price": 25500.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-semi-instant-electric-geyser-sem-300",
-    "available": true
+    "available": false
   },
   {
     "name": "Nasgas Semi Instant Electric Geyser SEM-120",
@@ -3045,7 +3045,7 @@
     "name": "Gree Split AC Inverter 1.0 Ton GS-12AITH21B-T3",
     "price": 168900.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-0-ton-gs-12aith21b-t3",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier Ref HRF-458 TIFB1U1 (IOT)",
@@ -3501,7 +3501,7 @@
     "name": "TCL LED 65\" 65P6L (4K UHD)",
     "price": 186000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-65-65p6l-4k-uhd",
-    "available": true
+    "available": false
   },
   {
     "name": "TCL LED 55\" 55P6L (4K UHD)",
@@ -3915,7 +3915,7 @@
     "name": "Canon Fast Electric Geyser FEWH-15 LCM",
     "price": 28900.0,
     "url": "https://japanelectronics.com.pk/products/canon-fast-electric-geyser-fewh-15-lcm",
-    "available": true
+    "available": false
   },
   {
     "name": "Super Asia E+G Geyser 55 Gallon (GEH-755)",
@@ -4077,7 +4077,7 @@
     "name": "Haier Refrigerator HRF-216 EBD Dark Metallic",
     "price": 63100.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-216-ebd-dark-mettalic",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Refrigerator 9178 LF Chrome PRO Hairline Silver",
@@ -6129,7 +6129,7 @@
     "name": "Kenwood Hand Mixer HMP-20WH",
     "price": 12500.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-hand-mixer-hmp-20wh",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier SBS Ref HRF-678TGG",
@@ -6237,7 +6237,7 @@
     "name": "Haier Refrigerator HRF-216 EPR Red Fridge",
     "price": 63000.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-216-epr-red",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier E- Start Top Mount Refrigerator HRF-216 EBS",
@@ -6307,9 +6307,9 @@
   },
   {
     "name": "BEETRO AIR FRYER (BOAF-601WD)",
-    "price": 24900.0,
+    "price": 30900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-air-fryer-boaf-601wd",
-    "available": false
+    "available": true
   },
   {
     "name": "BEETRO AIR FRYER (BOAF-401WD)",
@@ -7857,7 +7857,7 @@
     "name": "Homage Washing Machine HW-49102 Glass Gray Diamond",
     "price": 29800.0,
     "url": "https://japanelectronics.com.pk/products/homage-washing-machine-hw-49102-glass-gray-diamond",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier LED 43\" 43S81EUX (Q LED)",
@@ -8107,7 +8107,7 @@
   },
   {
     "name": "Samsung LED 75\" QA-75Q7FAAUSMM",
-    "price": 389900.0,
+    "price": 379900.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-75-qa-75q7faausmm",
     "available": true
   },
@@ -8143,7 +8143,7 @@
   },
   {
     "name": "Hisense LED 75\" 75Q6N",
-    "price": 272900.0,
+    "price": 273900.0,
     "url": "https://japanelectronics.com.pk/products/hisense-led-75-75q6n",
     "available": false
   },
@@ -9105,7 +9105,7 @@
     "name": "Haier Microwave Oven (HMW-20MPB)",
     "price": 14500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20mpb",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier Microwave Oven (HMW-20DSS)",
@@ -9195,7 +9195,7 @@
     "name": "West Point Induction Cooker WF-143",
     "price": 16000.0,
     "url": "https://japanelectronics.com.pk/products/west-point-induction-cooker-wf-143",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Food Processor FDP-65 (750WH)",
@@ -10591,7 +10591,7 @@
   },
   {
     "name": "Seco Table Dish Heater SG-2212",
-    "price": 3999.0,
+    "price": 3500.0,
     "url": "https://japanelectronics.com.pk/products/seco-table-dish-heater-sg-2212",
     "available": true
   },
@@ -11139,7 +11139,7 @@
     "name": "Dawlance No Frost Ref DTM-7650 GD (Inverter IOT)",
     "price": 195000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-no-frost-ref-dtm-7650-gd-inverter-iot",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Coffee Machine DWCM-5304 X",
@@ -11847,7 +11847,7 @@
     "name": "Super Asia A.W.M SA-809 G White",
     "price": 60000.0,
     "url": "https://japanelectronics.com.pk/products/super-asia-a-w-m-sa-809-g-white",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Built in Microwave Oven DBMO 25 BG Series",
@@ -12219,7 +12219,7 @@
     "name": "Haier Refrigerator HRF-246 EPR-01 Red Glass Door",
     "price": 69000.0,
     "url": "https://japanelectronics.com.pk/products/haier-refrigerator-hrf-246-epr-01-red",
-    "available": false
+    "available": true
   },
   {
     "name": "Dawlance Microwave Oven DW-550-AF Air Fryer Black",
@@ -12315,7 +12315,7 @@
     "name": "Nasgas Gas Geyser DG-55 Super Dlx Auto",
     "price": 55675.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-gas-geyser-dg-55-super-dlx-auto",
-    "available": true
+    "available": false
   },
   {
     "name": "Canon Water Dispenser CA-103",
@@ -12339,7 +12339,7 @@
     "name": "Fischer Water Cooler 35 Ltr Slim Model",
     "price": 69000.0,
     "url": "https://japanelectronics.com.pk/products/fischer-water-cooler-35-ltr-slim-model",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Side By Side Refrigerator HRF-622ICG",
@@ -12529,7 +12529,7 @@
   },
   {
     "name": "Kenwood Washing Machine KWM-899W",
-    "price": 21700.0,
+    "price": 22500.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-washing-machine-kwm-899w",
     "available": true
   },

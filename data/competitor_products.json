@@ -3,7 +3,7 @@
     "name": "LG LED 65\" 65QNED70B (Mini QLED)",
     "price": 261500.0,
     "url": "https://japanelectronics.com.pk/products/lg-led-65-65qned70b-mini-qled",
-    "available": false
+    "available": true
   },
   {
     "name": "KENWOOD W.M (KWM-21059 GREEN FLOWER OPAL) TWIN TUB",
@@ -205,19 +205,19 @@
   },
   {
     "name": "Beetro Fast Electric Geyser (WFE-80 Ltr) Solar Compatible",
-    "price": 55800.0,
+    "price": 43400.0,
     "url": "https://japanelectronics.com.pk/products/beetro-fast-electric-geyser-wfe-80-ltr-solar-compatible",
     "available": true
   },
   {
     "name": "Beetro Fast Electric Geyser (WFE-100 Ltr) Solar Compatible",
-    "price": 60300.0,
+    "price": 46900.0,
     "url": "https://japanelectronics.com.pk/products/beetro-fast-electric-geyser-wfe-100-ltr-solar-compatible",
     "available": true
   },
   {
     "name": "Beetro Fast Electric Geyser FFE-30 (30 Ltr) Solar Compatible",
-    "price": 45400.0,
+    "price": 35200.0,
     "url": "https://japanelectronics.com.pk/products/beetro-fast-electric-geyser-ffe-30-30-ltr-solar-compatible",
     "available": true
   },
@@ -373,7 +373,7 @@
   },
   {
     "name": "TCL LED 43\" 43P7L (Q LED)",
-    "price": 114000.0,
+    "price": 113400.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-43-43p7l-q-led",
     "available": true
   },
@@ -591,7 +591,7 @@
     "name": "ORIENT WATER DISPENSER (VELVET 3 SILK PURPLE)",
     "price": 36999.0,
     "url": "https://japanelectronics.com.pk/products/orient-water-dispenser-velvet-3-silk-purple",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Water Dispenser (HDR-TC2C1GR)",
@@ -2119,7 +2119,7 @@
   },
   {
     "name": "Beetro Built in Oven MAS-1020 (Electric + Gas)",
-    "price": 152100.0,
+    "price": 117000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-built-in-oven-mas-1020-electric-gas-75-ltr",
     "available": true
   },
@@ -2217,7 +2217,7 @@
     "name": "Crownline Dehumidifier MD-395",
     "price": 124000.0,
     "url": "https://japanelectronics.com.pk/products/crownline-dehumidifier-md-395",
-    "available": true
+    "available": false
   },
   {
     "name": "SAMSUNG LED 50\" CY-50U8000FUSMM",
@@ -2787,7 +2787,7 @@
     "name": "Haier D.Freezer (HDF-405 Inverter)",
     "price": 103500.0,
     "url": "https://japanelectronics.com.pk/products/haier-d-freezer-hdf-405-inverter",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood food processor FDP 05.50GY",
@@ -2871,7 +2871,7 @@
     "name": "TCL LED 65\" 65T6D (Q LED)",
     "price": 198000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-65-65t6d-q-led",
-    "available": true
+    "available": false
   },
   {
     "name": "TCL LED 55\" 55T6D (Q LED)",
@@ -2895,7 +2895,7 @@
     "name": "Samsung LED 43\" CY-43U8000FUSMM (4K + Smart)",
     "price": 90899.0,
     "url": "https://japanelectronics.com.pk/products/samsung-led-43-cy-43u8000fusmm-4k-smart",
-    "available": false
+    "available": true
   },
   {
     "name": "Haier LED 65\" H65S800UX PRO (Q LED)",
@@ -3183,7 +3183,7 @@
     "name": "Haier D.Freezer (HDF-175 IG Inverter Grey)",
     "price": 59000.0,
     "url": "https://japanelectronics.com.pk/products/haier-d-freezer-hdf-175-ig-inverter-grey",
-    "available": true
+    "available": false
   },
   {
     "name": "LG LED 75\" 75QNED86ASA (4K UHD)",
@@ -3621,7 +3621,7 @@
     "name": "Dawlance REF 9178 Graze + Gem Black",
     "price": 110000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-graze-gem-black",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance REF 9178 Acce Pro Meadow Green",
@@ -3795,7 +3795,7 @@
     "name": "Gree Split AC Inverter 1.0 Ton 12ZITH-2W (T3)",
     "price": 153900.0,
     "url": "https://japanelectronics.com.pk/products/gree-split-ac-inverter-1-0-ton-12zith-2w-t3",
-    "available": false
+    "available": true
   },
   {
     "name": "PEL Water Dispenser (PWD-316 Premier White/Black)",
@@ -3871,7 +3871,7 @@
   },
   {
     "name": "Beetro Fast Electric Geyser FFE-40 (40 Ltr)",
-    "price": 30600.0,
+    "price": 23500.0,
     "url": "https://japanelectronics.com.pk/products/beetro-fast-electric-geyser-ffe-40-40-ltr",
     "available": false
   },
@@ -4891,7 +4891,7 @@
   },
   {
     "name": "Beetro Kitchen Hob (Mas-09) 3 BRN S.Steel",
-    "price": 35800.0,
+    "price": 27000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hob-mas-09-3-brn-s-steel",
     "available": false
   },
@@ -4909,13 +4909,13 @@
   },
   {
     "name": "Beetro Kitchen Hob (RD-3938) 3 BRN Glass",
-    "price": 62500.0,
+    "price": 48000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hob-rd-3938-3-brn-glass",
     "available": false
   },
   {
     "name": "Beetro Kitchen Hob 329(RD-3329) 3 BRN Glass",
-    "price": 41600.0,
+    "price": 32000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hob-329rd-3329-3-brn-glass",
     "available": false
   },
@@ -4957,13 +4957,13 @@
   },
   {
     "name": "Beetro Kitchen Hood 155/106 (CH-3404 THS BF) 34\" Touch T-Shape",
-    "price": 55800.0,
+    "price": 42000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-155-106-ch-3404-ths-bf-34-touch-t-shape",
     "available": false
   },
   {
     "name": "Beetro Kitchen Hood 503 (RD-3403 THS) 34\" Touch + Hand Sensor",
-    "price": 44900.0,
+    "price": 35000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-503-rd-3403-ths-34-touch-hand-sensor",
     "available": true
   },
@@ -4983,7 +4983,7 @@
     "name": "Westpoint Garment Steamer WF-1353",
     "price": 8600.0,
     "url": "https://japanelectronics.com.pk/products/westpoint-garment-steamer-wf-1353",
-    "available": false
+    "available": true
   },
   {
     "name": "Philips Garment Steamer GC-484",
@@ -5053,7 +5053,7 @@
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-11000) 5 BRN GLS Top S.Door",
-    "price": 109900.0,
+    "price": 84000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-11000-5-brn-gls-top-s-door",
     "available": true
   },
@@ -5931,7 +5931,7 @@
     "name": "Dawlance Automatic Washing Machine DWT-14711 FLT",
     "price": 85000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-automatic-washing-machine-dwt-14711-flt",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Deep Freezer CF-91997 Signature Inverter in White",
@@ -6435,7 +6435,7 @@
     "name": "TCL FAWM (C2110FLG)",
     "price": 170910.0,
     "url": "https://japanelectronics.com.pk/products/tcl-fawm-c2110flg",
-    "available": true
+    "available": false
   },
   {
     "name": "TCL Split AC Inverter 1.5 Ton TAC-18SVN-AI-21",
@@ -6885,7 +6885,7 @@
     "name": "Nasgas E+G Geyser 30 Gallon (DEG-3030) Super Fast Heating Dlx",
     "price": 49450.0,
     "url": "https://japanelectronics.com.pk/products/nasgas-e-g-geyser-30-gallon-deg-3030-super-fast-heating-dlx",
-    "available": true
+    "available": false
   },
   {
     "name": "Nasgas E+G Geyser 20 Gallon (DEG-2020)",
@@ -7545,7 +7545,7 @@
     "name": "Kenwood Refrigerator Krf-Invertech-24457/320-L (GD) MRG",
     "price": 105000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-refrigerator-krf-invertech-24457-320-l-gd-mrg",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Refrigerator Krf-Invertech-25557/400-L (GD) Mirror",
@@ -7563,7 +7563,7 @@
     "name": "Kenwood Refrigerator Krf-Invertech-26657/480-L (GD) Mirror",
     "price": 125000.0,
     "url": "https://japanelectronics.com.pk/products/kenwood-refrigerator-krf-invertech-26657-480-l-gd-mirror",
-    "available": true
+    "available": false
   },
   {
     "name": "Kenwood Refrigerator Krf-Invertech-26657/480-L (GD) MRG",
@@ -7717,49 +7717,49 @@
   },
   {
     "name": "Beetro Electric & Gas Geyser 15 Gallon (FEG-15 14/12 Gauge)",
-    "price": 58200.0,
+    "price": 57000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-15-gallon-feg-15-14-12-gauge",
     "available": false
   },
   {
     "name": "Beetro Electric & Gas Geyser 15 Gallon (FEG-15 9/10 Guage)",
-    "price": 64200.0,
+    "price": 63000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-15-gallon-feg-15-9-10-guage",
     "available": true
   },
   {
     "name": "Beetro Electric & Gas Geyser 25 Gallon (FEG-25 14/12 Gauges)",
-    "price": 63700.0,
+    "price": 62000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-25-gallon-feg-25-14-12-gauges",
     "available": true
   },
   {
     "name": "Beetro Electric & Gas Geyser 25 Gallon (FEG-25 16/12 Gauge)",
-    "price": 61900.0,
+    "price": 61000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-25-gallon-feg-25-16-12-gauge",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Electric & Gas Geyser 35 Gallon (FEG-35 14/12 Gauge)",
-    "price": 75400.0,
+    "price": 74000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-35-gallon-feg-35-14-12-gauge",
     "available": true
   },
   {
     "name": "Beetro Electric & Gas Geyser 35 Gallon (FEG-35 16/12 Gauge)",
-    "price": 70900.0,
+    "price": 69000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-35-gallon-feg-35-16-12-gauge",
     "available": true
   },
   {
     "name": "Beetro Electric & Gas Geyser 35 Gallon (FEG-35 9/10 Gauge)",
-    "price": 87300.0,
+    "price": 85000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-35-gallon-feg-35-9-10-gauge",
     "available": true
   },
   {
     "name": "Beetro Electric & Gas Geyser 55 Gallon (FEG-55 16/12 Gauge)",
-    "price": 85100.0,
+    "price": 83000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-electric-gas-geyser-55-gallon-feg-55-16-12-gauge",
     "available": true
   },
@@ -7975,7 +7975,7 @@
   },
   {
     "name": "TCL LED 50\" 50S59K",
-    "price": 97500.0,
+    "price": 94000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-50-50s59k",
     "available": true
   },
@@ -8401,7 +8401,7 @@
   },
   {
     "name": "Beetro Fast Electric Geyser FFE-15 (15 Ltr)",
-    "price": 27000.0,
+    "price": 22200.0,
     "url": "https://japanelectronics.com.pk/products/beetro-fast-electric-geyser-ffe-15-15-ltr",
     "available": true
   },
@@ -9111,7 +9111,7 @@
     "name": "Haier Microwave Oven (HMW-20DSS)",
     "price": 19500.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmw-20dss",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Microwave Oven (DW-395 HCG)",
@@ -9777,7 +9777,7 @@
     "name": "Dawlance REF 9178 LF Avante Diamond Purple (GD)",
     "price": 87000.0,
     "url": "https://japanelectronics.com.pk/products/dawlance-ref-9178-lf-avante-diamond-purple-gd",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance REF 9178 Acce Coral Red (GD)",
@@ -9825,7 +9825,7 @@
     "name": "Midea Split AC Inverter 1.5 Ton (18-HRFN) Extreme",
     "price": 155000.0,
     "url": "https://japanelectronics.com.pk/products/midea-split-ac-inverter-1-5-ton-18-hrfn-extreme",
-    "available": true
+    "available": false
   },
   {
     "name": "Dawlance Split AC Inverter 1.5 Ton Mega T3 Pro 30",
@@ -9973,7 +9973,7 @@
   },
   {
     "name": "TCL LED 43\" 43S59K (Q LED)",
-    "price": 85500.0,
+    "price": 80000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-43-43s59k-q-led",
     "available": true
   },
@@ -9991,7 +9991,7 @@
   },
   {
     "name": "TCL LED 40\" 40S59K (Q LED)",
-    "price": 78000.0,
+    "price": 71500.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-40-40s59k-q-led",
     "available": true
   },
@@ -10003,7 +10003,7 @@
   },
   {
     "name": "TCL LED 32\" 32S59K (Q LED)",
-    "price": 58500.0,
+    "price": 55000.0,
     "url": "https://japanelectronics.com.pk/products/tcl-led-32-32s59k-q-led",
     "available": true
   },
@@ -11947,7 +11947,7 @@
   },
   {
     "name": "Beetro Electric & Gas Geyser 55 Gallon (FEG-55 9/10 Gauge)",
-    "price": 101500.0,
+    "price": 99000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-e-g-geyser-55-gallon-feg-55-9-10-gauge-auto-ignition",
     "available": true
   },
@@ -11961,7 +11961,7 @@
     "name": "Haier Microwave Oven HMN-62MX80",
     "price": 51000.0,
     "url": "https://japanelectronics.com.pk/products/haier-microwave-oven-hmn-62mx80",
-    "available": true
+    "available": false
   },
   {
     "name": "Haier Microwave Oven HMN-45200ESD",
@@ -11983,13 +11983,13 @@
   },
   {
     "name": "Beetro Electric & Gas Geyser 25 Gallon (FEG-25 9/10 Gauge)",
-    "price": 70100.0,
+    "price": 69000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-e-g-geyser-25-gallon-feg-25-9-10-gauge-auto-ignition",
     "available": true
   },
   {
     "name": "Beetro Kitchen Hood X-40 (MAS-3456 THS) 34\" Touch + Hand Sensor (Dual Motor)",
-    "price": 89400.0,
+    "price": 69000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-x-40-mas-3456-ths-34-touch-hand-sensor-dual-motor",
     "available": false
   },
@@ -12007,19 +12007,19 @@
   },
   {
     "name": "Beetro Kitchen Hood G-20 (MAS-3404 THS Plus) 34\" Touch T-Shape",
-    "price": 78500.0,
+    "price": 60000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-g-20-mas-3404-ths-plus-34-touch-t-shape",
     "available": false
   },
   {
     "name": "Beetro Kitchen Hood 455 (CH-3455 THS) 34\" Touch + Hand Sensor",
-    "price": 60700.0,
+    "price": 47000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-455-ch-3455-ths-34-touch-hand-sensor",
     "available": false
   },
   {
     "name": "Beetro Kitchen Hood (MAS-3457 THS) 34\" Touch + Hand Sensor",
-    "price": 85500.0,
+    "price": 65000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-mas-3457-ths-34-touch-hand-sensor",
     "available": false
   },
@@ -12031,37 +12031,37 @@
   },
   {
     "name": "Beetro Kitchen Hood (CH-2901 PB) 29\" Manual",
-    "price": 35400.0,
+    "price": 27000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-ch-2901-pb-29-manual",
     "available": false
   },
   {
     "name": "Beetro Kitchen Hood (CH-2703 Ths) 27\" Touch + Hand Sensor",
-    "price": 41600.0,
+    "price": 32000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-ch-2703-ths-27-touch-hand-sensor",
     "available": true
   },
   {
     "name": "Beetro Kitchen Hood (CH-2701 PB) 27\" Manual",
-    "price": 35200.0,
+    "price": 27000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-kitchen-hood-ch-2701-pb-27-manual",
     "available": false
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-9999) 5 BRN GLS Top S.Door (Timer)",
-    "price": 96900.0,
+    "price": 74000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-9999-5-brn-gls-top-s-door-timer",
     "available": false
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-8000) 3 BRN GLS Top S.Door",
-    "price": 84300.0,
+    "price": 64000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-8000-3-brn-gls-top-s-door",
     "available": true
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-786) 5 BRN Metal Top D.Door",
-    "price": 61800.0,
+    "price": 47000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-786-5-brn-metal-top-d-door",
     "available": true
   },
@@ -12079,37 +12079,37 @@
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-6500) 5 BRN GLS Top S.Door",
-    "price": 78400.0,
+    "price": 60000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-6500-5-brn-gls-top-s-door",
     "available": true
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-6002) 3 BRN GLS Top D.Door",
-    "price": 83700.0,
+    "price": 66000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-6002-3-brn-gls-top-d-door",
     "available": true
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-5000 Auto) 3 BRN Metal Top D.Door",
-    "price": 73400.0,
+    "price": 57000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-5000-auto-3-brn-metal-top-d-door",
     "available": true
   },
   {
     "name": "Beetro Cooking Range 34\" (WB-4000) 5 BRN GLS Top S.Door (Timer)",
-    "price": 78200.0,
+    "price": 62000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-34-wb-4000-5-brn-gls-top-s-door-timer",
     "available": true
   },
   {
     "name": "Beetro Cooking Range 27\" (WB-777) 3 BRN Metal Top S.Door",
-    "price": 49600.0,
+    "price": 42000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-27-wb-777-3-brn-metal-top-s-door",
     "available": true
   },
   {
     "name": "Beetro Cooking Range 27\" (WB-500) 3 BRN GLS Top S.Door",
-    "price": 65100.0,
+    "price": 53000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-cooking-range-27-wb-500-3-brn-gls-top-s-door",
     "available": true
   },
@@ -12123,23 +12123,23 @@
     "name": "Beetro Gas Geyser 55 Gallon (FG-55 9/10 Gauge) Auto Ignition",
     "price": 91300.0,
     "url": "https://japanelectronics.com.pk/products/beetro-gas-geyser-55-gallon-fg-55-9-10-gauge-auto-ignition",
-    "available": true
+    "available": false
   },
   {
     "name": "Beetro Instant Gas Geyser RD-07 (LPG) 7.0 Ltr",
-    "price": 36000.0,
+    "price": 34000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-instant-gas-geyser-rd-07-lpg-7-0-ltr",
     "available": false
   },
   {
     "name": "Beetro Instant Gas Geyser RD-09 (LPG) 9.0 Ltr",
-    "price": 46600.0,
+    "price": 44000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-instant-gas-geyser-rd-09-lpg-9-0-ltr",
     "available": true
   },
   {
     "name": "Beetro Instant Gas Geyser RD-09 (NG) 9.0 Ltr",
-    "price": 46600.0,
+    "price": 44000.0,
     "url": "https://japanelectronics.com.pk/products/beetro-instant-gas-geyser-rd-09-ng-9-0-ltr",
     "available": false
   },
@@ -12201,7 +12201,7 @@
     "name": "Royal Washing Machine RWM-1010",
     "price": 25000.0,
     "url": "https://japanelectronics.com.pk/products/royal-washing-machine-rwm-1010",
-    "available": true
+    "available": false
   },
   {
     "name": "NASGAS Hob DG-222 BK",
